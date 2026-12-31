@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Friuli-Venezia Giulia: cosa si visita, quando e come cambia</title>
+<style>
+__CSS__
+</style></head><body>
+<a class="skip" href="#main">Vai al contenuto</a><header class="w">__AVVISO__<h1>Friuli-Venezia Giulia: cosa si visita, quando e come cambia</h1>
+<p>Analisi delle recensioni TripAdvisor di <span id="hA"></span> attrazioni. Ogni recensione vale come una <strong>visita recensita</strong>: è una stima, non un conteggio dei turisti.</p></header>
+<div id="bar">
+<div class="w">
+<div class="tabs" role="tablist" aria-label="Schede della dashboard">
+<button type="button" role="tab" id="t-sintesi" aria-controls="p-sintesi" aria-selected="false" tabindex="-1">Sintesi</button>
+<button type="button" role="tab" id="t-cosa" aria-controls="p-cosa" aria-selected="false" tabindex="-1">Cosa e chi</button>
+<button type="button" role="tab" id="t-anni" aria-controls="p-anni" aria-selected="false" tabindex="-1">Negli anni</button>
+<button type="button" role="tab" id="t-stagioni" aria-controls="p-stagioni" aria-selected="false" tabindex="-1">Stagioni</button>
+<button type="button" role="tab" id="t-collegamenti" aria-controls="p-collegamenti" aria-selected="false" tabindex="-1">Collegamenti</button>
+<button type="button" role="tab" id="t-dati" aria-controls="p-dati" aria-selected="false" tabindex="-1">Dati e limiti</button></div>
+<button type="button" id="fb" aria-expanded="false" aria-controls="ff">Filtri</button>
+<div class="f" id="ff">
+<label>Dal<select id="f0"></select></label>
+<label>Al<select id="f1"></select></label>
+<label>Stagione<select id="fs"><option value="">Tutte</option><option value="0">Inverno (dic-feb)</option><option value="1">Primavera (mar-mag)</option><option value="2">Estate (giu-ago)</option><option value="3">Autunno (set-nov)</option></select></label>
+<label>Tipo di visita<select id="ft"></select></label>
+<label>Provincia<select id="fp"></select></label>
+<label>Attrazione<select id="fa"></select></label>
+<button id="fr" type="button">Azzera filtri</button><span id="stato" aria-live="polite"></span></div></div></div>
+<main class="w" id="main" tabindex="-1">
+<section role="tabpanel" id="p-sintesi" aria-labelledby="t-sintesi" tabindex="-1" hidden>
+<h2>Sintesi</h2><p class="m">I numeri principali e cosa raccontano.</p>
+<div class="kp" id="kp"></div>
+<div class="gs">
+<div class="k">
+<h3>Risultati principali</h3><p class="m">Calcolati su tutti i dati: non cambiano con i filtri.</p>
+<ol class="ris">__RIS__</ol></div>
+<div>
+<div class="k">
+<h3>Visite recensite per anno</h3><p class="m">Totale annuo, 2012-2022. In grigio il periodo Covid.</p>
+<div id="an0"></div></div>
+<div class="k">
+<h3>Visite recensite per mese</h3><p class="m">Quota di ciascun mese, 2012-2022.</p>
+<div id="ms0"></div></div>
+<div class="k">
+<h3>Tipi di visita</h3><p class="m">Quota di ciascun tipo nella selezione.</p>
+<div id="tq0"></div></div></div></div></section>
+<section role="tabpanel" id="p-cosa" aria-labelledby="t-cosa" tabindex="-1" hidden>
+<h2>Cosa si visita e chi lo visita</h2><p class="m">Le attrazioni, i tipi di visita e il profilo di chi recensisce.</p>
+<div class="k">
+<h3>Attrazioni più recensite</h3><p class="m">Le 12 attrazioni con più visite recensite nella selezione.</p>
+<div id="top"></div>
+<details><summary>Tutte le attrazioni con recensioni</summary><p class="m">__ATT__</p>
+<div class="tw" id="att"></div></details></div>
+<h2 class="sub">Tipo di visita</h2><p class="m">Le attrazioni sono raggruppate in base a cosa si va a vedere.</p>
+<div class="g2">
+<div class="k">
+<h3>Quanto pesa ogni tipo</h3><p class="m">Quota di visite recensite per tipo di visita.</p>
+<div id="tq"></div></div>
+<div class="k">
+<h3>Quanto piace ogni tipo</h3><p class="m">Voto medio da 1 a 5 e quota di recensioni con almeno 4 stelle.</p>
+<div class="tw" id="tv"></div></div></div>
+<div class="k">
+<h3>Come sono stati assegnati i tipi</h3><p class="m">Il tipo deriva dalla categoria TripAdvisor: se sono più di una, vale la più specifica. __COR__</p>
+<details><summary>Tabella di corrispondenza</summary>
+<div class="tw" id="map"></div></details></div>
+<div class="k">
+<h3>In quale provincia</h3><p class="m">Quota di visite recensite per provincia.</p>
+<div id="pq"></div></div>
+<h2 class="sub">Profilo dei visitatori</h2><p class="m">Con chi si viaggia e in che lingua si recensisce, per tipo di visita.</p>
+<div class="k">
+<h3>Con chi si visita</h3><p class="m">Percentuale sulle sole recensioni che indicano il tipo di viaggio. L'ultima colonna mostra quante non lo indicano. Dal 2019 manca molto più spesso.</p>
+<div class="tw" id="pv"></div></div>
+<div class="k">
+<h3>In che lingua si recensisce</h3><p class="m">Percentuale di visite recensite per lingua.</p>
+<div class="tw" id="pl"></div></div></section>
+<section role="tabpanel" id="p-anni" aria-labelledby="t-anni" tabindex="-1" hidden>
+<h2>Come cambia negli anni</h2><p class="m">Anno della visita, 2012-2022. <span class="esc"></span></p>
+<div class="k">
+<h3>Visite recensite per anno</h3><p class="m">Totale annuo e variazione sull'anno precedente. La fascia grigia indica il periodo Covid (2020-2021).</p>
+<div id="an"></div>
+<div id="anT"></div></div>
+<div class="k">
+<h3>Andamento di ogni tipo di visita</h3><p class="m">Visite recensite per anno. Ogni riquadro ha la propria scala, quindi confronta le forme e non le altezze.</p>
+<div class="sm" id="sm"></div>
+<div id="smT"></div></div>
+<h2 class="sub">Prima, durante e dopo il Covid</h2><p class="m">In percentuale, perché i volumi sono molto diversi.</p>
+<div class="k">
+<h3>Cosa si visita, nei tre periodi</h3><p class="m">Quota di ogni tipo di visita sul totale del periodo.</p>
+<div class="lg pe"></div>
+<div id="et"></div>
+<div id="etT"></div></div>
+<div class="k">
+<h3>Dove si va, nei tre periodi</h3><p class="m">Quota di ogni provincia sul totale del periodo.</p>
+<div class="lg pe"></div>
+<div id="ep"></div>
+<div id="epT"></div></div>
+<div class="k">
+<h3>Tipi di visita, anno per anno</h3><p class="m">Ogni colonna vale 100%: mostra il peso di ciascun tipo in quell'anno.</p>
+<div class="tw" id="ey"></div></div></section>
+<section role="tabpanel" id="p-stagioni" aria-labelledby="t-stagioni" tabindex="-1" hidden>
+<h2>Stagionalità</h2><p class="m">Mese della visita, 2012-2022. <span class="esc"></span></p>
+<div class="g2">
+<div class="k">
+<h3>Distribuzione per mese</h3><p class="m">Quota delle visite recensite in ciascun mese.</p>
+<div id="ms"></div>
+<div id="msT"></div></div>
+<div class="k">
+<h3>Distribuzione per stagione</h3><p class="m">Quota delle visite recensite in ciascuna stagione. Dicembre è contato nell'inverno.</p>
+<div id="st"></div></div></div>
+<div class="k">
+<h3>Mesi e anni</h3><p class="m">Ogni riga vale 100%: mostra come si distribuiscono le visite recensite di quell'anno. Più scuro significa più concentrato.</p>
+<div class="tw" id="hm"></div></div>
+<div class="k">
+<h3>Quando si concentra ogni tipo di visita</h3><p class="m">Ogni riga vale 100%: mostra i mesi di picco di ciascun tipo.</p>
+<div class="tw" id="ht"></div></div>
+<div class="k">
+<h3>Quando si visita ogni provincia</h3><p class="m">Ogni riga vale 100%: mostra i mesi di picco di ciascuna provincia.</p>
+<div class="tw" id="hp"></div></div>
+<div class="k">
+<h3>Quando si visita, nei tre periodi</h3><p class="m">Quota di visite recensite per mese sul totale del periodo.</p>
+<div class="lg pe"></div>
+<div id="em"></div>
+<div id="emT"></div></div></section>
+<section role="tabpanel" id="p-collegamenti" aria-labelledby="t-collegamenti" tabindex="-1" hidden>
+<h2>Mappa dei collegamenti</h2><p class="m">__NOD__ Due attrazioni sono collegate quando le stesse persone le hanno recensite entrambe nel periodo scelto. Il periodo si sceglie qui sotto; i filtri tipo di visita, provincia e attrazione evidenziano i cerchi.</p>
+<div class="k">
+<h3>Quali attrazioni hanno visitatori in comune</h3><p class="m">Cerchio più grande: più visitatori. Linea più spessa: più visitatori in comune. Le dimensioni sono relative al periodo mostrato. I cerchi sbiaditi non hanno collegamenti tra quelli visualizzati. Le posizioni restano ferme, così si vede cosa cambia. Tocca un cerchio per isolarne i collegamenti; da tastiera usa il filtro Attrazione.</p>
+<div class="gc">
+<button id="gp" type="button">Avvia animazione</button>
+<label>Anno<input id="gy" type="range" min="2012" max="2022" step="1" value="2016"></label>
+<label>Oppure un periodo<select id="gf"></select></label>
+<label>Colori<select id="gc"><option value="g">Provincia</option><option value="t">Tipo di visita</option></select></label>
+<label>Collegamenti mostrati<select id="gk"><option value="40">I 40 più forti</option><option value="80" selected>Gli 80 più forti</option><option value="200">I 200 più forti</option><option value="0">Tutti</option></select></label>
+<button id="gi" type="button" >Ingrandisci</button>
+<button id="go" type="button" >Riduci</button></div>
+<div class="gx">
+<div>
+<div class="lg" id="gl"></div>
+<div id="gm"></div></div>
+<div>
+<div id="gt" aria-live="polite"></div><p class="m" id="gs"></p>
+<div id="gd"></div></div></div></div>
+<div class="k">
+<h3>Si resta nella stessa provincia?</h3><p class="m">Le attrazioni più recensite di ogni provincia tra quelle sulla mappa. La tabella mostra in quante province è stato chi ha recensito almeno due attrazioni nel periodo. I periodi hanno durate diverse: confronta le quote con cautela.</p>
+<div class="g2" id="gg" style="margin:12px 0"></div><h4>In quante province si va</h4>
+<div class="tw" id="gu"></div></div>
+<div class="k">
+<h3>Prima, durante e dopo il Covid</h3><p class="m">La stessa mappa nei tre periodi, con i 60 collegamenti più forti di ciascuno.</p>
+<div class="g3" id="g3"></div></div>
+<div class="g2">
+<div class="k">
+<h3>Quanti visitano più di un'attrazione</h3><p class="m">Quota di visitatori che nello stesso anno hanno recensito almeno due attrazioni.</p>
+<div id="gq"></div>
+<div id="gqT"></div></div>
+<div class="k">
+<h3>Cosa racconta la rete</h3>__RETE__</div></div>
+<div class="k">
+<h3>Chi è al centro della rete, anno per anno</h3><p class="m">Percentuale dei visitatori con più attrazioni che è passata da ciascuna. Le somme superano 100% perché ognuno ne ha recensite almeno due.</p>
+<div class="tw" id="gh"></div></div></section>
+<section role="tabpanel" id="p-dati" aria-labelledby="t-dati" tabindex="-1" hidden>
+<h2>Dati e limiti</h2>
+<div class="k">__LIM__</div></section></main>
+<div id="tip" role="tooltip"></div>
+<script id="D" type="application/json">__DATA__</script>
+<script>
+__JS__
+</script></body></html>

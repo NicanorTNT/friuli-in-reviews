@@ -1,0 +1,2172 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Friuli-Venezia Giulia: cosa si visita, quando e come cambia</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9;
+  --s: #fff;
+  --ink: #191919;
+  --ink2: #666;
+  --grid: #e7e7e7;
+  --base: #c2c2c2;
+  --bd: rgba(11, 11, 11, .12);
+  --c1: #257de0;
+  --c2: #f47230;
+  --c3: #00b894;
+  --c4: #444;
+  --heat: #1757ac;
+  --band: rgba(11, 11, 11, .055)
+}
+
+@media(prefers-color-scheme:dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b0b0b;
+    --s: #191919;
+    --ink: #efefef;
+    --ink2: #9c9c9c;
+    --grid: #303030;
+    --base: #474747;
+    --bd: rgba(255, 255, 255, .14);
+    --c1: #338ced;
+    --c2: #e76624;
+    --c3: #00a888;
+    --c4: #d0d0d0;
+    --heat: #2370cd;
+    --band: rgba(255, 255, 255, .07)
+  }
+}
+
+* {
+  box-sizing: border-box
+}
+
+html {
+  scroll-padding-top: var(--sp, 130px)
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif
+}
+
+.w {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px
+}
+
+header {
+  padding: 28px 0 16px
+}
+
+h1 {
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0 0 8px;
+  text-wrap: balance
+}
+
+h2 {
+  font-size: 21px;
+  margin: 0 0 4px
+}
+
+h3 {
+  font-size: 16px;
+  margin: 0 0 2px
+}
+
+p {
+  margin: 0 0 8px;
+  max-width: 78ch
+}
+
+.m {
+  color: var(--ink2);
+  font-size: 13.5px
+}
+
+#bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--page);
+  border-bottom: 1px solid var(--bd);
+  padding: 10px 0
+}
+
+.f {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: end
+}
+
+.f label {
+  font-size: 12.5px;
+  color: var(--ink2);
+  display: grid;
+  gap: 2px
+}
+
+select,
+input,
+button {
+  font: inherit;
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--s);
+  border: 1px solid var(--base);
+  border-radius: 6px;
+  padding: 6px 8px;
+  min-height: 36px;
+  max-width: 100%
+}
+
+button {
+  cursor: pointer
+}
+
+button:hover {
+  border-color: var(--c1)
+}
+
+button:disabled {
+  opacity: .45;
+  cursor: default
+}
+
+:focus-visible {
+  outline: 2px solid var(--c1);
+  outline-offset: 2px
+}
+
+#fa {
+  width: 250px
+}
+
+#stato {
+  font-size: 13.5px;
+  margin-top: 8px
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 10px;
+  font-size: 14px
+}
+
+a {
+  color: var(--c1)
+}
+
+section {
+  padding: 30px 0 6px
+}
+
+.k {
+  background: var(--s);
+  border: 1px solid var(--bd);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin: 14px 0;
+  min-width: 0
+}
+
+.g2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px
+}
+
+.g2>.k {
+  margin: 0
+}
+
+.kp {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 14px;
+  margin: 14px 0
+}
+
+.kp .k {
+  margin: 0
+}
+
+.kp b {
+  display: block;
+  font-size: 30px;
+  line-height: 1.15;
+  font-weight: 600
+}
+
+.kp .k:first-child b {
+  font-size: 48px
+}
+
+.br {
+  display: grid;
+  grid-template-columns: minmax(110px, 34%) 1fr;
+  gap: 10px;
+  align-items: center;
+  padding: 3px 0;
+  font-size: 14px
+}
+
+.br>span {
+  text-align: right;
+  overflow-wrap: anywhere;
+  line-height: 1.25
+}
+
+.tr {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0
+}
+
+.tr i {
+  display: block;
+  height: 16px;
+  background: var(--c1);
+  border-radius: 0 4px 4px 0;
+  min-width: 1px;
+  flex: none
+}
+
+.br:hover i {
+  filter: brightness(1.12)
+}
+
+.tw {
+  overflow-x: auto;
+  margin-top: 8px
+}
+
+table {
+  border-collapse: separate;
+  border-spacing: 2px;
+  font-size: 13.5px;
+  width: 100%
+}
+
+th {
+  font-weight: 500;
+  color: var(--ink2);
+  text-align: right;
+  padding: 4px 6px;
+  font-size: 12.5px;
+  vertical-align: bottom
+}
+
+th:first-child,
+td.l,
+th.l {
+  text-align: left
+}
+
+td {
+  padding: 5px 6px;
+  text-align: right;
+  font-variant-numeric: tabular-nums
+}
+
+tbody th {
+  color: var(--ink);
+  font-size: 13.5px;
+  min-width: 130px
+}
+
+.h td.c {
+  background: color-mix(in oklab, var(--heat) var(--p), var(--s));
+  border-radius: 3px;
+  min-width: 42px;
+  text-align: center
+}
+
+.h td.hi {
+  color: #fff
+}
+
+.h td.c:hover {
+  outline: 2px solid var(--ink)
+}
+
+.few {
+  color: var(--ink2);
+  font-style: italic
+}
+
+table.t {
+  border-spacing: 0
+}
+
+table.t td,
+table.t th {
+  border-bottom: 1px solid var(--grid)
+}
+
+details {
+  margin-top: 10px;
+  font-size: 14px
+}
+
+summary {
+  cursor: pointer;
+  color: var(--ink2)
+}
+
+details .tw {
+  max-height: 420px;
+  overflow: auto
+}
+
+.sm {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 18px 20px;
+  margin-top: 10px
+}
+
+.sm h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0
+}
+
+.lg {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  font-size: 13.5px;
+  margin: 8px 0
+}
+
+.lg span::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 6px;
+  background: var(--k)
+}
+
+svg {
+  display: block;
+  width: 100%;
+  overflow: visible
+}
+
+svg text {
+  fill: var(--ink2);
+  font-size: 12px;
+  font-family: inherit
+}
+
+svg text.v {
+  fill: var(--ink)
+}
+
+.gb {
+  display: grid;
+  gap: 2px
+}
+
+.gb i {
+  height: 9px
+}
+
+.gb .tr {
+  font-size: 12px;
+  line-height: 11px
+}
+
+#tip {
+  position: fixed;
+  z-index: 9;
+  pointer-events: none;
+  background: var(--s);
+  color: var(--ink);
+  border: 1px solid var(--base);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 13px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .18);
+  max-width: 290px;
+  white-space: pre-line;
+  display: none
+}
+
+#tip b {
+  display: block
+}
+
+.vz {
+  color: var(--ink2);
+  padding: 18px 0
+}
+
+th button {
+  border: 0;
+  background: none;
+  padding: 0;
+  min-height: 0;
+  font-size: 12.5px;
+  color: var(--ink2)
+}
+
+ol.ris {
+  padding-left: 22px;
+  max-width: 85ch
+}
+
+ol.ris li {
+  margin: 0 0 12px
+}
+
+.ip {
+  display: block;
+  color: var(--ink2)
+}
+
+@media(max-width:800px) {
+  .g2 {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .kp {
+    grid-template-columns: 1fr 1fr
+  }
+
+  #bar {
+    position: static
+  }
+
+  h1 {
+    font-size: 24px
+  }
+
+  .k {
+    padding: 14px 12px
+  }
+}
+
+@media print {
+  #bar {
+    position: static
+  }
+}
+
+.gx {
+  display: grid;
+  grid-template-columns: minmax(0, 2.3fr) minmax(250px, 1fr);
+  gap: 18px;
+  margin-top: 10px
+}
+
+.gc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: end;
+  margin-top: 10px
+}
+
+.gc label {
+  font-size: 12.5px;
+  color: var(--ink2);
+  display: grid;
+  gap: 2px
+}
+
+.gc input[type=range] {
+  width: min(340px, 60vw);
+  padding: 0;
+  accent-color: var(--c1)
+}
+
+#gt {
+  font-size: 22px;
+  font-weight: 600
+}
+
+#gm {
+  border: 1px solid var(--grid);
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative
+}
+
+#gm svg {
+  overflow: hidden;
+  touch-action: pan-y
+}
+
+.nd {
+  cursor: pointer
+}
+
+.nd circle {
+  transition: r .6s, opacity .4s
+}
+
+.ed {
+  transition: stroke-width .6s, opacity .4s
+}
+
+svg text.nl {
+  fill: var(--ink);
+  font-size: 12px;
+  paint-order: stroke;
+  stroke: var(--s);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  pointer-events: none
+}
+
+.g3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 10px
+}
+
+.g3 h4 {
+  font-size: 14px;
+  margin: 0
+}
+
+.lk {
+  border: 0;
+  background: none;
+  padding: 0;
+  min-height: 0;
+  color: var(--c1);
+  text-align: left;
+  font-size: 13.5px
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .nd circle,
+  .ed {
+    transition: none
+  }
+}
+
+@media(max-width:800px) {
+
+  .gx,
+  .g3 {
+    grid-template-columns: minmax(0, 1fr)
+  }
+}
+
+[hidden] {
+  display: none !important
+}
+
+:root {
+  --link: #1b64be
+}
+
+@media(prefers-color-scheme:dark) {
+  :root {
+    --link: #6aabf1
+  }
+}
+
+a,
+.lk {
+  color: var(--link) !important
+}
+
+.skip {
+  position: absolute;
+  left: -9999px
+}
+
+.skip:focus {
+  left: 12px;
+  top: 8px;
+  z-index: 20;
+  background: var(--s);
+  padding: 8px 12px;
+  border-radius: 6px
+}
+
+#main:focus,
+section:focus {
+  outline: none
+}
+
+header {
+  padding: 22px 0 10px
+}
+
+header p {
+  margin: 0
+}
+
+h1 {
+  font-size: 24px
+}
+
+h2 {
+  font-size: 22px
+}
+
+h2.sub {
+  font-size: 19px;
+  margin-top: 34px
+}
+
+section {
+  padding: 22px 0 40px
+}
+
+#bar {
+  padding: 0 0 10px;
+  background: var(--page)
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--base);
+  margin-bottom: 10px;
+  overflow-x: auto;
+  scrollbar-width: none
+}
+
+.tabs button {
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  background: none;
+  color: var(--ink2);
+  min-height: 44px;
+  padding: 8px 14px;
+  white-space: nowrap;
+  flex: none;
+  font-size: 15px
+}
+
+.tabs button:hover {
+  color: var(--ink);
+  background: var(--band)
+}
+
+.tabs button[aria-selected=true] {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: var(--c1)
+}
+
+.tabs button:focus-visible {
+  outline-offset: -3px
+}
+
+#fb {
+  display: none
+}
+
+#stato {
+  align-self: center;
+  color: var(--ink2);
+  font-size: 13px;
+  margin: 0;
+  flex: 1 1 220px;
+  line-height: 1.35
+}
+
+.f select.on {
+  border-color: var(--c1);
+  box-shadow: inset 0 0 0 1px var(--c1)
+}
+
+select:disabled {
+  opacity: .5
+}
+
+.gs {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 14px;
+  align-items: start
+}
+
+.gs .k {
+  margin: 0 0 14px
+}
+
+.g2 {
+  align-items: start
+}
+
+.kp .k:first-child b {
+  font-size: 30px
+}
+
+.kp {
+  grid-template-columns: repeat(4, 1fr)
+}
+
+.kp small {
+  color: var(--ink2);
+  font-size: 12.5px
+}
+
+ol.ris li {
+  margin: 0 0 16px
+}
+
+ol.ris strong {
+  display: block
+}
+
+ol.ris a {
+  display: inline-block;
+  padding: 3px 0;
+  font-size: 14px
+}
+
+.lk,
+th button {
+  min-height: 24px !important
+}
+
+summary {
+  padding: 4px 0
+}
+
+.h td.c {
+  color: #000
+}
+
+.h td.hi {
+  color: #fff
+}
+
+@media(prefers-color-scheme:dark) {
+  .h td.c {
+    color: #fff
+  }
+}
+
+@media(max-width:800px) {
+  #bar {
+    position: sticky
+  }
+
+  .gs {
+    grid-template-columns: minmax(0, 1fr)
+  }
+
+  .kp {
+    grid-template-columns: 1fr 1fr
+  }
+
+  #fb {
+    display: block;
+    width: 100%
+  }
+
+  #ff {
+    display: none;
+    margin-top: 10px
+  }
+
+  #ff.open {
+    display: flex;
+    max-height: 60vh;
+    overflow: auto
+  }
+
+  #fa {
+    width: 100%
+  }
+
+  h1 {
+    font-size: 21px
+  }
+
+  .tabs button {
+    padding: 8px 11px
+  }
+}
+
+@media print {
+  #bar {
+    display: none
+  }
+}
+
+:root {
+  --mut: #949494
+}
+
+</style></head><body>
+<a class="skip" href="#main">Vai al contenuto</a><header class="w"><p class="k"><strong>Dati inventati.</strong> Attrazioni, utenti e recensioni di questa pagina non esistono: mostrano come funziona la dashboard. I risultati reali sono nel README.</p><h1>Friuli-Venezia Giulia: cosa si visita, quando e come cambia</h1>
+<p>Analisi delle recensioni TripAdvisor di <span id="hA"></span> attrazioni. Ogni recensione vale come una <strong>visita recensita</strong>: è una stima, non un conteggio dei turisti.</p></header>
+<div id="bar">
+<div class="w">
+<div class="tabs" role="tablist" aria-label="Schede della dashboard">
+<button type="button" role="tab" id="t-sintesi" aria-controls="p-sintesi" aria-selected="false" tabindex="-1">Sintesi</button>
+<button type="button" role="tab" id="t-cosa" aria-controls="p-cosa" aria-selected="false" tabindex="-1">Cosa e chi</button>
+<button type="button" role="tab" id="t-anni" aria-controls="p-anni" aria-selected="false" tabindex="-1">Negli anni</button>
+<button type="button" role="tab" id="t-stagioni" aria-controls="p-stagioni" aria-selected="false" tabindex="-1">Stagioni</button>
+<button type="button" role="tab" id="t-collegamenti" aria-controls="p-collegamenti" aria-selected="false" tabindex="-1">Collegamenti</button>
+<button type="button" role="tab" id="t-dati" aria-controls="p-dati" aria-selected="false" tabindex="-1">Dati e limiti</button></div>
+<button type="button" id="fb" aria-expanded="false" aria-controls="ff">Filtri</button>
+<div class="f" id="ff">
+<label>Dal<select id="f0"></select></label>
+<label>Al<select id="f1"></select></label>
+<label>Stagione<select id="fs"><option value="">Tutte</option><option value="0">Inverno (dic-feb)</option><option value="1">Primavera (mar-mag)</option><option value="2">Estate (giu-ago)</option><option value="3">Autunno (set-nov)</option></select></label>
+<label>Tipo di visita<select id="ft"></select></label>
+<label>Provincia<select id="fp"></select></label>
+<label>Attrazione<select id="fa"></select></label>
+<button id="fr" type="button">Azzera filtri</button><span id="stato" aria-live="polite"></span></div></div></div>
+<main class="w" id="main" tabindex="-1">
+<section role="tabpanel" id="p-sintesi" aria-labelledby="t-sintesi" tabindex="-1" hidden>
+<h2>Sintesi</h2><p class="m">I numeri principali e cosa raccontano.</p>
+<div class="kp" id="kp"></div>
+<div class="gs">
+<div class="k">
+<h3>Risultati principali</h3><p class="m">Calcolati su tutti i dati: non cambiano con i filtri.</p>
+<ol class="ris"><li><strong>Anno con più recensioni.</strong>2016, con 341 visite recensite.<br><a href="#anni" data-tab="anni">Vedi il trend annuale</a></li>
+<li><strong>Voto medio.</strong>4,34 su 5.<br><a href="#cosa" data-tab="cosa">Confronta i tipi di visita</a></li></ol></div>
+<div>
+<div class="k">
+<h3>Visite recensite per anno</h3><p class="m">Totale annuo, 2012-2022. In grigio il periodo Covid.</p>
+<div id="an0"></div></div>
+<div class="k">
+<h3>Visite recensite per mese</h3><p class="m">Quota di ciascun mese, 2012-2022.</p>
+<div id="ms0"></div></div>
+<div class="k">
+<h3>Tipi di visita</h3><p class="m">Quota di ciascun tipo nella selezione.</p>
+<div id="tq0"></div></div></div></div></section>
+<section role="tabpanel" id="p-cosa" aria-labelledby="t-cosa" tabindex="-1" hidden>
+<h2>Cosa si visita e chi lo visita</h2><p class="m">Le attrazioni, i tipi di visita e il profilo di chi recensisce.</p>
+<div class="k">
+<h3>Attrazioni più recensite</h3><p class="m">Le 12 attrazioni con più visite recensite nella selezione.</p>
+<div id="top"></div>
+<details><summary>Tutte le attrazioni con recensioni</summary><p class="m">Altre 1 attrazioni sono negli elenchi di TripAdvisor ma senza recensioni raccolte: qui non compaiono.</p>
+<div class="tw" id="att"></div></details></div>
+<h2 class="sub">Tipo di visita</h2><p class="m">Le attrazioni sono raggruppate in base a cosa si va a vedere.</p>
+<div class="g2">
+<div class="k">
+<h3>Quanto pesa ogni tipo</h3><p class="m">Quota di visite recensite per tipo di visita.</p>
+<div id="tq"></div></div>
+<div class="k">
+<h3>Quanto piace ogni tipo</h3><p class="m">Voto medio da 1 a 5 e quota di recensioni con almeno 4 stelle.</p>
+<div class="tw" id="tv"></div></div></div>
+<div class="k">
+<h3>Come sono stati assegnati i tipi</h3><p class="m">Il tipo deriva dalla categoria TripAdvisor: se sono più di una, vale la più specifica. </p>
+<details><summary>Tabella di corrispondenza</summary>
+<div class="tw" id="map"></div></details></div>
+<div class="k">
+<h3>In quale provincia</h3><p class="m">Quota di visite recensite per provincia.</p>
+<div id="pq"></div></div>
+<h2 class="sub">Profilo dei visitatori</h2><p class="m">Con chi si viaggia e in che lingua si recensisce, per tipo di visita.</p>
+<div class="k">
+<h3>Con chi si visita</h3><p class="m">Percentuale sulle sole recensioni che indicano il tipo di viaggio. L'ultima colonna mostra quante non lo indicano. Dal 2019 manca molto più spesso.</p>
+<div class="tw" id="pv"></div></div>
+<div class="k">
+<h3>In che lingua si recensisce</h3><p class="m">Percentuale di visite recensite per lingua.</p>
+<div class="tw" id="pl"></div></div></section>
+<section role="tabpanel" id="p-anni" aria-labelledby="t-anni" tabindex="-1" hidden>
+<h2>Come cambia negli anni</h2><p class="m">Anno della visita, 2012-2022. <span class="esc"></span></p>
+<div class="k">
+<h3>Visite recensite per anno</h3><p class="m">Totale annuo e variazione sull'anno precedente. La fascia grigia indica il periodo Covid (2020-2021).</p>
+<div id="an"></div>
+<div id="anT"></div></div>
+<div class="k">
+<h3>Andamento di ogni tipo di visita</h3><p class="m">Visite recensite per anno. Ogni riquadro ha la propria scala, quindi confronta le forme e non le altezze.</p>
+<div class="sm" id="sm"></div>
+<div id="smT"></div></div>
+<h2 class="sub">Prima, durante e dopo il Covid</h2><p class="m">In percentuale, perché i volumi sono molto diversi.</p>
+<div class="k">
+<h3>Cosa si visita, nei tre periodi</h3><p class="m">Quota di ogni tipo di visita sul totale del periodo.</p>
+<div class="lg pe"></div>
+<div id="et"></div>
+<div id="etT"></div></div>
+<div class="k">
+<h3>Dove si va, nei tre periodi</h3><p class="m">Quota di ogni provincia sul totale del periodo.</p>
+<div class="lg pe"></div>
+<div id="ep"></div>
+<div id="epT"></div></div>
+<div class="k">
+<h3>Tipi di visita, anno per anno</h3><p class="m">Ogni colonna vale 100%: mostra il peso di ciascun tipo in quell'anno.</p>
+<div class="tw" id="ey"></div></div></section>
+<section role="tabpanel" id="p-stagioni" aria-labelledby="t-stagioni" tabindex="-1" hidden>
+<h2>Stagionalità</h2><p class="m">Mese della visita, 2012-2022. <span class="esc"></span></p>
+<div class="g2">
+<div class="k">
+<h3>Distribuzione per mese</h3><p class="m">Quota delle visite recensite in ciascun mese.</p>
+<div id="ms"></div>
+<div id="msT"></div></div>
+<div class="k">
+<h3>Distribuzione per stagione</h3><p class="m">Quota delle visite recensite in ciascuna stagione. Dicembre è contato nell'inverno.</p>
+<div id="st"></div></div></div>
+<div class="k">
+<h3>Mesi e anni</h3><p class="m">Ogni riga vale 100%: mostra come si distribuiscono le visite recensite di quell'anno. Più scuro significa più concentrato.</p>
+<div class="tw" id="hm"></div></div>
+<div class="k">
+<h3>Quando si concentra ogni tipo di visita</h3><p class="m">Ogni riga vale 100%: mostra i mesi di picco di ciascun tipo.</p>
+<div class="tw" id="ht"></div></div>
+<div class="k">
+<h3>Quando si visita ogni provincia</h3><p class="m">Ogni riga vale 100%: mostra i mesi di picco di ciascuna provincia.</p>
+<div class="tw" id="hp"></div></div>
+<div class="k">
+<h3>Quando si visita, nei tre periodi</h3><p class="m">Quota di visite recensite per mese sul totale del periodo.</p>
+<div class="lg pe"></div>
+<div id="em"></div>
+<div id="emT"></div></div></section>
+<section role="tabpanel" id="p-collegamenti" aria-labelledby="t-collegamenti" tabindex="-1" hidden>
+<h2>Mappa dei collegamenti</h2><p class="m">Ogni cerchio è un'attrazione: sono le 20 con più visitatori, su 20. Due attrazioni sono collegate quando le stesse persone le hanno recensite entrambe nel periodo scelto. Il periodo si sceglie qui sotto; i filtri tipo di visita, provincia e attrazione evidenziano i cerchi.</p>
+<div class="k">
+<h3>Quali attrazioni hanno visitatori in comune</h3><p class="m">Cerchio più grande: più visitatori. Linea più spessa: più visitatori in comune. Le dimensioni sono relative al periodo mostrato. I cerchi sbiaditi non hanno collegamenti tra quelli visualizzati. Le posizioni restano ferme, così si vede cosa cambia. Tocca un cerchio per isolarne i collegamenti; da tastiera usa il filtro Attrazione.</p>
+<div class="gc">
+<button id="gp" type="button">Avvia animazione</button>
+<label>Anno<input id="gy" type="range" min="2012" max="2022" step="1" value="2016"></label>
+<label>Oppure un periodo<select id="gf"></select></label>
+<label>Colori<select id="gc"><option value="g">Provincia</option><option value="t">Tipo di visita</option></select></label>
+<label>Collegamenti mostrati<select id="gk"><option value="40">I 40 più forti</option><option value="80" selected>Gli 80 più forti</option><option value="200">I 200 più forti</option><option value="0">Tutti</option></select></label>
+<button id="gi" type="button" >Ingrandisci</button>
+<button id="go" type="button" >Riduci</button></div>
+<div class="gx">
+<div>
+<div class="lg" id="gl"></div>
+<div id="gm"></div></div>
+<div>
+<div id="gt" aria-live="polite"></div><p class="m" id="gs"></p>
+<div id="gd"></div></div></div></div>
+<div class="k">
+<h3>Si resta nella stessa provincia?</h3><p class="m">Le attrazioni più recensite di ogni provincia tra quelle sulla mappa. La tabella mostra in quante province è stato chi ha recensito almeno due attrazioni nel periodo. I periodi hanno durate diverse: confronta le quote con cautela.</p>
+<div class="g2" id="gg" style="margin:12px 0"></div><h4>In quante province si va</h4>
+<div class="tw" id="gu"></div></div>
+<div class="k">
+<h3>Prima, durante e dopo il Covid</h3><p class="m">La stessa mappa nei tre periodi, con i 60 collegamenti più forti di ciascuno.</p>
+<div class="g3" id="g3"></div></div>
+<div class="g2">
+<div class="k">
+<h3>Quanti visitano più di un'attrazione</h3><p class="m">Quota di visitatori che nello stesso anno hanno recensito almeno due attrazioni.</p>
+<div id="gq"></div>
+<div id="gqT"></div></div>
+<div class="k">
+<h3>Cosa racconta la rete</h3><ul>
+<li>Con i dati reali qui compaiono le osservazioni sulla rete.</li>
+</ul><p class="m">Un collegamento indica che le stesse persone hanno recensito entrambe le attrazioni, non che siano passate direttamente dall'una all'altra.</p></div></div>
+<div class="k">
+<h3>Chi è al centro della rete, anno per anno</h3><p class="m">Percentuale dei visitatori con più attrazioni che è passata da ciascuna. Le somme superano 100% perché ognuno ne ha recensite almeno due.</p>
+<div class="tw" id="gh"></div></div></section>
+<section role="tabpanel" id="p-dati" aria-labelledby="t-dati" tabindex="-1" hidden>
+<h2>Dati e limiti</h2>
+<div class="k"><ul>
+<li><strong>Totali.</strong> Le recensioni raccolte sono 1.723. Ne sono contate 1.711: 12 erano copie nella stessa attrazione.</li>
+<li><strong>Periodo.</strong> Trend e stagionalità usano 1.711 recensioni. Restano fuori 0 senza mese di visita e 0 di anni troppo scarsi o parziali.</li>
+<li><strong>Raccolta incompleta.</strong> Per 1 attrazioni TripAdvisor dichiara 1.000 recensioni in tutto, ma non ne è stata raccolta nessuna. Sono quasi tutte molto piccole.</li>
+<li><strong>Dopo il Covid.</strong> Le recensioni sono molte meno, quindi le quote del 2022 sono meno precise.</li>
+<li><strong>Tipo di viaggio.</strong> Manca nel 15% delle recensioni del 2018 e nel 27% di quelle del 2022.</li>
+<li><strong>Provincia.</strong> È ricavata dall'indirizzo della pagina TripAdvisor. I tour possono toccare anche altre province.</li>
+<li><strong>Privacy.</strong> Questa versione non contiene testi, titoli, date di pubblicazione, nomi utente o luoghi di origine. Per ogni recensione restano attrazione, mese della visita, voto, tipo di viaggio e lingua.</li>
+</ul></div></section></main>
+<div id="tip" role="tooltip"></div>
+<script id="D" type="application/json">{"T":["Musei","Luoghi di culto","Divertimento e zoo","Mare e spiagge","Natura e montagna","Enogastronomia e locali","Tour e trasporti","Eventi e cultura","Sport e benessere","Shopping","Patrimonio storico","Piazze e vie","Altro"],"P":["Trieste","Udine","Pordenone","Gorizia","Non indicata"],"A":[["Piazza Esempio",11,"Points of Interest & Landmarks",3.5,1000,111,0],["Castel Finto",10,"Castles",3.5,1000,128,0],["Museo delle Ipotesi",0,"Speciality Museums",4.5,1000,123,0],["Molo dei Prototipi",11,"Piers & Boardwalks",4.0,1000,119,0],["Grotta Segnaposto",4,"Caverns & Caves",4.0,1000,121,0],["Caffè Simulato",5,"Coffeehouses",4.0,1000,120,0],["Loggia di Prova",10,"Architectural Buildings",3.5,1000,84,1],["Laghi Immaginari",4,"Bodies of Water",3.5,1000,102,1],["Spiaggia Fittizia",3,"Beaches",5.0,1000,94,1],["Zoo Inesistente",2,"Zoos",3.5,1000,100,1],["Cantina del Test",5,"Wineries & Vineyards",3.5,1000,123,1],["Museo del Dato Mancante",0,"Art Museums",3.5,1000,111,1],["Diga del Collaudo",10,"Dams",4.0,1000,46,2],["Duomo di San Campione",1,"Churches & Cathedrals",4.0,1000,55,2],["Parco delle Bozze",4,"Parks",3.5,1000,47,2],["Teatro Dimostrativo",7,"Theaters",4.0,1000,49,2],["Basilica Inventata",1,"Religious Sites • Churches & Cathedrals",5.0,1000,49,3],["Isola Provvisoria",3,"Beaches",4.0,1000,48,3],["Borgo di Verifica",11,"Historic Walking Areas",5.0,1000,44,3],["Mercato Apparente",9,"Speciality & Gift Shops",4.5,1000,49,3]],"R":[[0,2012,4,5,4,0],[0,2012,8,4,0,0],[0,2012,10,4,2,0],[0,2012,10,5,3,0],[0,2013,1,4,1,0],[0,2013,1,4,2,0],[0,2013,1,5,0,2],[0,2013,6,4,0,0],[0,2014,2,4,1,0],[0,2014,2,5,1,0],[0,2014,7,5,4,0],[0,2014,8,4,4,0],[0,2014,12,3,1,0],[0,2015,1,4,2,4],[0,2015,7,4,4,0],[0,2015,7,5,0,0],[0,2015,7,5,1,0],[0,2015,8,5,1,2],[0,2015,9,3,0,1],[0,2015,9,4,1,0],[0,2015,9,5,0,0],[0,2015,9,5,4,1],[0,2015,10,4,4,0],[0,2015,11,5,4,3],[0,2016,1,5,0,0],[0,2016,3,4,0,0],[0,2016,3,5,3,0],[0,2016,4,2,0,0],[0,2016,4,4,1,0],[0,2016,4,4,1,4],[0,2016,4,5,3,2],[0,2016,5,4,4,0],[0,2016,5,5,2,0],[0,2016,6,5,1,0],[0,2016,7,3,0,1],[0,2016,7,3,4,0],[0,2016,7,5,0,0],[0,2016,7,5,4,0],[0,2016,8,5,4,1],[0,2016,9,4,0,0],[0,2016,9,5,0,3],[0,2016,9,5,1,0],[0,2016,9,5,2,0],[0,2016,9,5,2,0],[0,2016,10,1,3,0],[0,2016,12,4,1,0],[0,2016,12,4,2,0],[0,2017,1,4,3,1],[0,2017,2,4,0,0],[0,2017,2,4,2,0],[0,2017,3,3,0,0],[0,2017,3,5,3,0],[0,2017,4,4,4,0],[0,2017,4,5,1,0],[0,2017,5,4,4,0],[0,2017,6,3,4,0],[0,2017,6,5,3,0],[0,2017,8,3,0,0],[0,2017,8,3,4,0],[0,2017,8,4,3,0],[0,2017,8,4,4,0],[0,2017,8,5,2,0],[0,2017,10,3,2,1],[0,2017,10,5,0,0],[0,2017,11,4,2,0],[0,2017,11,5,1,0],[0,2017,12,4,3,0],[0,2017,12,4,4,0],[0,2018,1,4,0,2],[0,2018,3,5,3,0],[0,2018,4,5,3,0],[0,2018,5,4,1,2],[0,2018,6,3,1,0],[0,2018,6,5,4,0],[0,2018,7,3,0,3],[0,2018,7,4,1,0],[0,2018,7,5,3,0],[0,2018,8,2,3,0],[0,2018,8,4,0,0],[0,2018,8,5,0,0],[0,2018,8,5,1,1],[0,2018,8,5,2,1],[0,2018,8,5,3,0],[0,2018,10,4,0,0],[0,2018,10,4,2,0],[0,2018,11,5,4,2],[0,2018,12,5,1,0],[0,2019,3,4,4,0],[0,2019,5,1,4,0],[0,2019,8,4,2,0],[0,2019,8,4,4,0],[0,2019,9,4,3,0],[0,2019,9,5,0,0],[0,2019,10,4,3,0],[0,2019,10,5,1,0],[0,2019,12,5,0,0],[0,2020,9,1,1,0],[0,2020,10,1,2,0],[0,2020,11,3,2,0],[0,2021,4,4,0,2],[0,2022,1,4,3,0],[0,2022,2,5,1,0],[0,2022,2,5,3,0],[0,2022,5,4,2,0],[0,2022,7,4,2,0],[0,2022,7,5,0,1],[0,2022,7,5,0,2],[0,2022,8,5,0,0],[0,2022,8,5,2,0],[0,2022,10,5,1,2],[0,2022,12,5,2,1],[1,2012,10,5,2,0],[1,2013,1,5,3,0],[1,2013,6,3,4,0],[1,2013,8,5,4,0],[1,2013,12,5,0,1],[1,2013,12,5,0,2],[1,2014,2,5,2,0],[1,2014,2,5,3,0],[1,2014,3,5,0,0],[1,2014,4,5,2,0],[1,2014,4,5,3,0],[1,2014,5,4,4,0],[1,2014,5,4,4,0],[1,2014,7,4,4,0],[1,2014,7,5,1,0],[1,2014,8,5,0,0],[1,2014,10,4,0,0],[1,2014,10,5,2,0],[1,2014,12,5,1,0],[1,2015,1,5,3,4],[1,2015,3,4,0,0],[1,2015,3,4,3,0],[1,2015,4,5,3,0],[1,2015,5,4,4,0],[1,2015,5,5,1,0],[1,2015,6,5,2,0],[1,2015,8,4,1,0],[1,2015,8,4,4,0],[1,2015,8,4,4,0],[1,2015,8,5,3,0],[1,2015,9,4,3,0],[1,2015,9,5,2,0],[1,2015,9,5,3,1],[1,2015,10,4,1,0],[1,2015,12,4,2,2],[1,2015,12,5,2,3],[1,2016,1,5,3,0],[1,2016,6,5,0,0],[1,2016,6,5,4,0],[1,2016,7,3,3,0],[1,2016,7,5,0,0],[1,2016,7,5,0,0],[1,2016,7,5,3,0],[1,2016,8,4,3,0],[1,2016,8,4,4,0],[1,2016,8,5,4,0],[1,2016,9,4,0,0],[1,2016,9,5,0,3],[1,2016,11,5,0,1],[1,2016,12,5,0,0],[1,2017,1,5,0,0],[1,2017,4,2,2,0],[1,2017,6,2,0,0],[1,2017,6,4,0,0],[1,2017,6,4,2,0],[1,2017,7,4,0,0],[1,2017,7,5,3,0],[1,2017,8,3,0,0],[1,2017,8,4,2,0],[1,2017,10,4,3,1],[1,2017,10,5,2,1],[1,2017,10,5,4,0],[1,2017,12,5,2,0],[1,2018,1,4,3,2],[1,2018,3,5,1,0],[1,2018,3,5,2,0],[1,2018,3,5,3,0],[1,2018,4,5,4,0],[1,2018,4,5,4,0],[1,2018,5,5,0,0],[1,2018,5,5,2,0],[1,2018,5,5,4,2],[1,2018,6,4,2,0],[1,2018,6,5,4,0],[1,2018,7,5,1,2],[1,2018,7,5,4,0],[1,2018,8,4,0,0],[1,2018,8,4,1,1],[1,2018,8,4,3,0],[1,2018,8,5,1,0],[1,2018,8,5,3,0],[1,2018,8,5,4,3],[1,2018,9,4,4,0],[1,2018,10,5,0,2],[1,2018,12,3,2,0],[1,2018,12,4,0,2],[1,2018,12,5,2,0],[1,2019,2,3,2,0],[1,2019,3,3,1,0],[1,2019,3,5,3,0],[1,2019,4,4,3,0],[1,2019,7,4,4,0],[1,2019,7,5,2,0],[1,2019,7,5,2,0],[1,2019,7,5,4,0],[1,2019,8,4,3,0],[1,2019,8,5,3,0],[1,2019,9,4,1,0],[1,2019,9,4,1,0],[1,2019,9,4,3,2],[1,2019,10,3,3,0],[1,2019,10,5,0,0],[1,2019,11,5,2,0],[1,2019,12,5,2,0],[1,2019,12,5,4,1],[1,2020,1,5,1,0],[1,2020,3,5,2,0],[1,2020,7,5,0,0],[1,2020,8,5,2,0],[1,2020,8,5,2,0],[1,2020,10,5,0,0],[1,2020,10,5,1,0],[1,2021,4,5,3,2],[1,2021,8,4,4,0],[1,2021,10,5,3,1],[1,2021,12,4,4,0],[1,2021,12,5,1,4],[1,2022,2,5,0,0],[1,2022,7,4,3,0],[1,2022,7,5,1,1],[1,2022,7,5,2,2],[1,2022,7,5,4,0],[1,2022,8,5,2,0],[1,2022,9,5,1,1],[1,2022,9,5,4,0],[1,2022,12,3,1,1],[1,2022,12,4,0,0],[1,2022,12,4,3,1],[2,2013,8,3,2,0],[2,2013,9,5,1,0],[2,2013,12,5,1,1],[2,2014,4,4,1,0],[2,2014,4,5,3,0],[2,2014,4,5,4,0],[2,2014,5,5,1,0],[2,2014,5,5,4,4],[2,2014,7,5,2,0],[2,2014,8,4,4,0],[2,2014,8,5,1,0],[2,2014,12,4,2,0],[2,2014,12,5,2,0],[2,2015,3,5,0,0],[2,2015,4,3,3,0],[2,2015,7,3,2,0],[2,2015,7,5,1,0],[2,2015,7,5,1,0],[2,2015,7,5,3,0],[2,2015,8,4,0,0],[2,2015,8,4,3,2],[2,2015,8,5,1,0],[2,2015,8,5,2,0],[2,2015,8,5,3,0],[2,2015,8,5,4,0],[2,2015,9,3,2,0],[2,2015,9,5,0,0],[2,2015,10,4,0,0],[2,2016,3,3,1,0],[2,2016,3,5,4,0],[2,2016,3,5,4,0],[2,2016,4,4,0,1],[2,2016,4,5,2,3],[2,2016,4,5,3,4],[2,2016,5,1,2,0],[2,2016,5,3,4,0],[2,2016,5,4,0,0],[2,2016,6,4,1,0],[2,2016,7,4,0,0],[2,2016,7,5,3,0],[2,2016,7,5,4,0],[2,2016,8,4,3,0],[2,2016,8,4,3,1],[2,2016,8,4,4,0],[2,2016,8,5,0,2],[2,2016,8,5,2,0],[2,2016,8,5,3,0],[2,2016,9,4,1,0],[2,2016,9,4,4,0],[2,2016,9,5,3,2],[2,2016,9,5,4,0],[2,2016,10,5,4,0],[2,2016,12,4,3,0],[2,2017,2,1,1,0],[2,2017,2,5,1,0],[2,2017,2,5,1,0],[2,2017,2,5,3,0],[2,2017,3,3,1,0],[2,2017,4,1,2,0],[2,2017,4,4,4,0],[2,2017,6,4,0,0],[2,2017,6,5,0,0],[2,2017,6,5,3,0],[2,2017,6,5,3,0],[2,2017,7,4,2,0],[2,2017,7,5,4,0],[2,2017,8,4,2,0],[2,2017,8,5,4,0],[2,2017,9,5,2,0],[2,2017,9,5,4,0],[2,2017,10,5,2,0],[2,2017,10,5,3,0],[2,2017,10,5,4,0],[2,2018,3,3,2,0],[2,2018,4,5,1,0],[2,2018,4,5,3,0],[2,2018,4,5,4,0],[2,2018,4,5,4,0],[2,2018,5,5,3,0],[2,2018,5,5,3,0],[2,2018,6,5,2,0],[2,2018,6,5,3,0],[2,2018,8,1,1,0],[2,2018,8,1,1,0],[2,2018,8,1,2,3],[2,2018,8,4,4,0],[2,2018,8,4,4,0],[2,2018,9,4,1,0],[2,2018,9,5,3,0],[2,2018,9,5,3,1],[2,2018,10,4,3,0],[2,2018,10,4,4,0],[2,2018,11,4,4,0],[2,2018,11,5,1,0],[2,2018,12,5,0,0],[2,2019,1,4,1,0],[2,2019,3,5,1,0],[2,2019,3,5,2,2],[2,2019,4,4,2,0],[2,2019,4,5,2,0],[2,2019,7,4,1,4],[2,2019,7,5,4,0],[2,2019,8,5,3,0],[2,2019,12,4,1,0],[2,2019,12,4,4,1],[2,2019,12,5,1,0],[2,2019,12,5,2,0],[2,2020,6,3,0,0],[2,2020,6,5,0,3],[2,2020,7,5,1,0],[2,2020,10,3,0,0],[2,2021,5,5,0,1],[2,2021,7,4,1,0],[2,2021,10,5,1,0],[2,2021,12,4,0,0],[2,2022,2,4,1,0],[2,2022,5,4,3,0],[2,2022,7,5,0,2],[2,2022,8,4,2,0],[2,2022,8,5,1,0],[2,2022,9,5,1,0],[2,2022,10,2,0,2],[2,2022,11,5,2,2],[3,2013,1,4,3,2],[3,2013,6,4,2,0],[3,2013,8,4,3,0],[3,2013,8,5,1,0],[3,2013,12,4,0,2],[3,2013,12,4,1,0],[3,2014,2,4,4,0],[3,2014,2,5,0,0],[3,2014,4,4,4,0],[3,2014,4,5,1,0],[3,2014,5,5,4,0],[3,2014,8,3,1,0],[3,2014,8,4,1,0],[3,2014,8,4,3,0],[3,2014,8,5,2,1],[3,2015,1,5,0,1],[3,2015,4,2,4,0],[3,2015,4,3,4,0],[3,2015,4,4,2,0],[3,2015,5,4,1,0],[3,2015,6,5,0,0],[3,2015,7,3,1,0],[3,2015,7,3,4,0],[3,2015,7,5,3,0],[3,2015,8,5,2,0],[3,2015,9,5,0,0],[3,2015,10,5,0,4],[3,2015,11,5,0,0],[3,2015,11,5,1,3],[3,2016,1,4,2,0],[3,2016,2,3,1,0],[3,2016,4,1,0,1],[3,2016,5,5,2,0],[3,2016,5,5,3,0],[3,2016,7,5,0,0],[3,2016,7,5,1,0],[3,2016,7,5,3,3],[3,2016,7,5,4,0],[3,2016,8,5,0,0],[3,2016,8,5,1,1],[3,2016,8,5,2,0],[3,2016,9,4,3,1],[3,2016,9,4,4,0],[3,2016,9,5,1,0],[3,2016,10,2,2,0],[3,2016,11,5,1,0],[3,2016,12,5,0,0],[3,2016,12,5,1,0],[3,2016,12,5,4,0],[3,2017,2,3,0,0],[3,2017,2,5,1,0],[3,2017,2,5,3,0],[3,2017,3,5,4,0],[3,2017,4,2,3,0],[3,2017,4,5,0,0],[3,2017,4,5,1,0],[3,2017,6,4,2,0],[3,2017,7,4,3,0],[3,2017,8,5,0,0],[3,2017,8,5,0,0],[3,2017,8,5,1,0],[3,2017,8,5,2,0],[3,2017,8,5,3,0],[3,2017,8,5,4,0],[3,2017,10,5,4,1],[3,2017,12,5,3,0],[3,2018,1,4,3,2],[3,2018,1,5,3,0],[3,2018,4,5,1,0],[3,2018,4,5,1,0],[3,2018,4,5,2,0],[3,2018,5,4,2,2],[3,2018,6,4,3,0],[3,2018,6,4,4,0],[3,2018,7,4,1,0],[3,2018,7,4,1,2],[3,2018,7,5,3,3],[3,2018,8,3,1,1],[3,2018,8,5,2,1],[3,2018,8,5,4,0],[3,2018,9,4,1,0],[3,2018,9,4,4,0],[3,2018,10,3,0,2],[3,2018,10,5,2,0],[3,2018,11,5,4,0],[3,2019,3,3,0,0],[3,2019,3,5,2,0],[3,2019,6,4,0,0],[3,2019,7,2,2,0],[3,2019,7,5,0,0],[3,2019,8,1,4,0],[3,2019,8,5,1,0],[3,2019,9,5,0,0],[3,2019,10,5,2,1],[3,2019,10,5,3,0],[3,2019,10,5,3,1],[3,2020,1,4,1,0],[3,2020,3,5,1,0],[3,2020,5,4,4,0],[3,2020,6,5,2,0],[3,2020,8,5,4,0],[3,2020,8,5,4,0],[3,2020,10,3,0,0],[3,2021,4,5,3,2],[3,2021,11,4,0,0],[3,2021,11,4,1,0],[3,2021,11,5,0,0],[3,2021,12,3,4,4],[3,2022,2,4,0,0],[3,2022,4,5,3,0],[3,2022,5,5,0,0],[3,2022,5,5,2,1],[3,2022,6,5,0,0],[3,2022,7,3,0,0],[3,2022,7,5,2,0],[3,2022,7,5,4,0],[3,2022,8,5,3,0],[3,2022,9,4,1,1],[3,2022,12,4,3,1],[4,2012,9,3,3,0],[4,2012,10,4,3,0],[4,2012,11,5,2,0],[4,2013,1,5,3,0],[4,2013,3,4,1,2],[4,2013,8,5,1,0],[4,2013,9,5,4,0],[4,2013,12,3,3,1],[4,2013,12,5,3,2],[4,2014,1,4,1,0],[4,2014,3,3,0,0],[4,2014,3,5,2,0],[4,2014,4,5,4,0],[4,2014,5,4,4,0],[4,2014,5,5,1,0],[4,2014,7,5,3,0],[4,2014,8,3,1,0],[4,2014,8,5,1,0],[4,2014,12,5,0,0],[4,2014,12,5,2,0],[4,2015,1,5,2,4],[4,2015,3,4,2,0],[4,2015,3,5,0,4],[4,2015,4,5,3,0],[4,2015,6,5,3,0],[4,2015,6,5,4,0],[4,2015,7,3,2,0],[4,2015,7,4,4,0],[4,2015,7,5,3,0],[4,2015,7,5,4,0],[4,2015,8,3,0,0],[4,2015,8,4,3,0],[4,2015,8,4,4,0],[4,2015,9,3,4,1],[4,2015,9,4,0,0],[4,2015,9,5,0,0],[4,2015,9,5,1,0],[4,2015,10,3,1,0],[4,2015,10,5,0,0],[4,2015,11,2,4,0],[4,2015,12,5,0,3],[4,2016,1,5,2,0],[4,2016,4,3,3,4],[4,2016,4,5,4,0],[4,2016,4,5,4,4],[4,2016,5,3,2,0],[4,2016,5,3,4,0],[4,2016,5,4,4,0],[4,2016,5,5,0,0],[4,2016,6,4,4,0],[4,2016,7,5,1,1],[4,2016,8,3,4,0],[4,2016,8,4,3,0],[4,2016,8,4,4,0],[4,2016,8,5,0,0],[4,2016,8,5,1,0],[4,2016,8,5,2,0],[4,2016,8,5,4,0],[4,2016,9,4,0,0],[4,2016,9,4,1,2],[4,2016,9,4,3,0],[4,2016,9,5,0,0],[4,2016,9,5,1,3],[4,2016,12,1,3,0],[4,2016,12,5,1,1],[4,2016,12,5,2,0],[4,2016,12,5,2,0],[4,2017,1,4,4,1],[4,2017,1,5,1,0],[4,2017,2,4,2,0],[4,2017,2,5,0,0],[4,2017,3,5,4,0],[4,2017,4,4,0,0],[4,2017,5,5,2,0],[4,2017,6,4,2,2],[4,2017,6,5,3,0],[4,2017,8,5,1,0],[4,2017,8,5,4,0],[4,2017,9,3,1,0],[4,2017,9,4,3,0],[4,2017,10,5,2,0],[4,2017,12,4,0,0],[4,2018,4,4,2,0],[4,2018,4,4,4,0],[4,2018,4,4,4,0],[4,2018,5,5,1,1],[4,2018,6,4,1,0],[4,2018,6,5,1,0],[4,2018,6,5,1,0],[4,2018,7,5,3,2],[4,2018,7,5,4,3],[4,2018,8,3,1,0],[4,2018,8,5,0,0],[4,2018,8,5,1,0],[4,2018,8,5,2,0],[4,2018,8,5,3,2],[4,2018,8,5,4,3],[4,2018,9,3,4,0],[4,2018,9,5,2,2],[4,2018,10,5,2,2],[4,2018,11,4,0,0],[4,2018,11,4,2,0],[4,2018,12,5,2,0],[4,2019,3,5,2,2],[4,2019,3,5,3,0],[4,2019,4,5,4,0],[4,2019,8,3,1,0],[4,2019,8,5,2,0],[4,2019,8,5,4,0],[4,2019,10,5,2,1],[4,2019,10,5,4,0],[4,2019,12,4,0,0],[4,2020,2,4,3,0],[4,2020,8,4,1,0],[4,2020,10,4,3,0],[4,2020,11,5,1,0],[4,2021,12,5,4,0],[4,2021,12,5,4,4],[4,2022,7,5,4,1],[4,2022,8,5,4,0],[4,2022,9,5,1,0],[5,2012,6,5,3,0],[5,2012,10,3,0,0],[5,2012,11,4,4,0],[5,2013,1,5,0,0],[5,2013,1,5,4,2],[5,2013,6,5,2,0],[5,2014,3,2,4,0],[5,2014,4,4,3,0],[5,2014,5,5,0,0],[5,2014,5,5,1,0],[5,2014,6,5,1,0],[5,2014,10,3,3,0],[5,2015,2,3,1,0],[5,2015,2,5,1,0],[5,2015,3,2,4,0],[5,2015,3,5,2,0],[5,2015,3,5,3,0],[5,2015,4,4,2,0],[5,2015,4,4,2,0],[5,2015,5,3,2,0],[5,2015,8,4,1,2],[5,2015,8,4,4,0],[5,2015,9,5,1,0],[5,2015,9,5,3,0],[5,2015,10,5,2,2],[5,2015,12,5,1,3],[5,2016,1,3,1,0],[5,2016,2,4,1,0],[5,2016,3,4,4,0],[5,2016,3,5,4,0],[5,2016,4,3,3,0],[5,2016,4,4,3,0],[5,2016,4,5,2,0],[5,2016,5,4,4,0],[5,2016,5,5,4,0],[5,2016,6,4,2,0],[5,2016,6,5,1,0],[5,2016,7,4,0,0],[5,2016,7,4,1,0],[5,2016,7,5,2,0],[5,2016,8,3,2,0],[5,2016,8,4,2,0],[5,2016,8,5,0,0],[5,2016,8,5,4,0],[5,2016,9,4,2,0],[5,2016,9,5,2,0],[5,2016,11,4,2,0],[5,2016,12,3,1,0],[5,2017,2,4,3,0],[5,2017,2,5,4,0],[5,2017,3,4,3,0],[5,2017,3,5,2,0],[5,2017,4,4,0,0],[5,2017,4,5,3,0],[5,2017,6,5,0,0],[5,2017,6,5,1,0],[5,2017,7,4,1,0],[5,2017,7,4,1,2],[5,2017,7,5,0,0],[5,2017,7,5,2,0],[5,2017,8,3,4,4],[5,2017,8,5,0,0],[5,2017,9,3,1,0],[5,2017,9,4,3,0],[5,2017,9,5,4,0],[5,2017,10,5,2,0],[5,2017,12,3,0,0],[5,2017,12,4,4,0],[5,2018,3,3,4,0],[5,2018,4,5,1,0],[5,2018,4,5,3,0],[5,2018,5,4,1,0],[5,2018,5,4,1,0],[5,2018,5,5,1,1],[5,2018,6,2,2,0],[5,2018,6,5,1,0],[5,2018,6,5,3,0],[5,2018,7,3,4,2],[5,2018,7,5,1,0],[5,2018,7,5,3,0],[5,2018,8,4,0,0],[5,2018,8,5,2,0],[5,2018,8,5,2,0],[5,2018,8,5,4,0],[5,2019,2,4,0,0],[5,2019,3,1,3,0],[5,2019,3,4,4,2],[5,2019,3,5,1,4],[5,2019,5,5,2,0],[5,2019,5,5,2,0],[5,2019,6,4,2,0],[5,2019,7,5,1,0],[5,2019,7,5,1,0],[5,2019,8,4,0,0],[5,2019,8,5,0,0],[5,2019,9,5,1,0],[5,2019,10,2,4,1],[5,2019,10,3,1,0],[5,2019,10,5,1,1],[5,2019,12,4,4,1],[5,2019,12,5,2,0],[5,2020,7,3,0,2],[5,2020,7,4,4,0],[5,2020,8,4,4,0],[5,2020,8,5,1,0],[5,2020,9,1,1,0],[5,2020,9,5,2,0],[5,2020,10,5,4,0],[5,2020,11,5,4,0],[5,2021,4,5,2,2],[5,2021,10,5,2,0],[5,2021,11,5,1,0],[5,2021,12,4,1,0],[5,2021,12,5,0,0],[5,2022,1,4,1,3],[5,2022,5,5,3,0],[5,2022,5,5,4,0],[5,2022,7,2,1,0],[5,2022,8,3,0,0],[5,2022,9,3,1,0],[6,2012,4,3,4,0],[6,2012,5,4,2,1],[6,2013,1,3,4,0],[6,2013,4,4,4,0],[6,2013,6,5,1,0],[6,2013,6,5,4,0],[6,2013,7,5,4,0],[6,2013,10,5,3,0],[6,2014,1,5,0,0],[6,2014,1,5,0,0],[6,2014,3,4,4,0],[6,2014,4,5,1,0],[6,2014,5,3,3,0],[6,2014,5,5,0,0],[6,2014,6,4,2,0],[6,2014,7,2,1,0],[6,2014,7,2,3,0],[6,2014,8,5,3,0],[6,2014,8,5,3,1],[6,2014,9,5,1,0],[6,2014,10,5,4,0],[6,2015,1,4,3,2],[6,2015,2,3,0,1],[6,2015,5,5,0,0],[6,2015,5,5,3,1],[6,2015,6,3,2,1],[6,2015,6,5,3,0],[6,2015,7,3,4,0],[6,2015,7,4,1,0],[6,2015,7,5,0,0],[6,2015,11,5,2,0],[6,2015,12,4,2,0],[6,2015,12,5,3,0],[6,2015,12,5,4,0],[6,2016,1,4,2,0],[6,2016,3,5,3,0],[6,2016,4,4,3,0],[6,2016,4,4,4,0],[6,2016,5,4,0,0],[6,2016,5,5,1,0],[6,2016,5,5,3,0],[6,2016,5,5,3,0],[6,2016,6,5,0,0],[6,2016,7,4,4,0],[6,2016,7,5,3,0],[6,2016,7,5,4,0],[6,2016,12,5,0,0],[6,2016,12,5,2,2],[6,2017,4,4,0,0],[6,2017,6,3,3,0],[6,2017,6,4,3,0],[6,2017,6,5,0,0],[6,2017,7,3,0,0],[6,2017,7,5,0,0],[6,2017,7,5,1,1],[6,2017,8,4,3,2],[6,2017,8,5,1,0],[6,2017,8,5,1,4],[6,2017,9,4,1,1],[6,2017,9,4,1,3],[6,2017,10,4,3,3],[6,2018,5,3,0,2],[6,2018,9,5,3,0],[6,2018,10,5,2,0],[6,2018,12,3,2,0],[6,2018,12,5,0,0],[6,2019,3,5,2,0],[6,2019,3,5,4,0],[6,2019,4,5,0,1],[6,2019,7,5,0,0],[6,2019,7,5,4,4],[6,2019,8,3,1,0],[6,2019,8,5,1,0],[6,2019,8,5,4,0],[6,2019,10,4,0,0],[6,2019,11,5,0,0],[6,2019,11,5,2,4],[6,2020,8,4,1,0],[6,2021,2,4,4,0],[6,2021,7,3,2,0],[6,2021,7,5,1,0],[6,2022,3,4,1,1],[6,2022,10,4,3,0],[6,2022,12,5,4,0],[7,2012,8,4,2,1],[7,2012,9,5,3,0],[7,2013,4,5,1,0],[7,2013,7,3,1,0],[7,2013,7,4,3,0],[7,2013,12,5,1,0],[7,2014,1,5,3,0],[7,2014,1,5,4,0],[7,2014,5,4,0,0],[7,2014,5,4,3,0],[7,2014,7,5,0,0],[7,2014,7,5,3,0],[7,2014,8,1,2,0],[7,2014,8,3,1,0],[7,2014,8,5,0,0],[7,2015,1,4,3,2],[7,2015,1,5,1,0],[7,2015,5,5,2,1],[7,2015,6,5,3,0],[7,2015,7,1,2,0],[7,2015,7,4,0,0],[7,2015,7,5,3,0],[7,2015,8,5,0,0],[7,2015,9,4,1,0],[7,2015,12,2,4,0],[7,2015,12,4,4,0],[7,2015,12,5,3,0],[7,2015,12,5,4,0],[7,2016,1,5,0,0],[7,2016,2,4,4,0],[7,2016,2,5,2,0],[7,2016,3,3,4,0],[7,2016,4,4,3,0],[7,2016,6,2,4,0],[7,2016,6,3,4,0],[7,2016,7,2,4,0],[7,2016,7,5,1,0],[7,2016,7,5,2,0],[7,2016,7,5,3,0],[7,2016,7,5,4,0],[7,2016,8,2,4,0],[7,2016,8,4,3,0],[7,2016,9,3,0,0],[7,2016,9,4,0,2],[7,2016,9,5,3,3],[7,2016,10,4,1,0],[7,2016,11,2,4,0],[7,2016,11,5,2,1],[7,2016,12,3,3,2],[7,2017,3,5,1,0],[7,2017,4,4,1,1],[7,2017,5,5,2,0],[7,2017,6,5,0,0],[7,2017,8,4,0,0],[7,2017,8,4,2,0],[7,2017,8,4,3,2],[7,2017,9,5,1,1],[7,2017,10,4,3,0],[7,2017,10,5,0,3],[7,2017,12,3,4,0],[7,2018,1,4,0,0],[7,2018,3,4,0,0],[7,2018,5,1,2,0],[7,2018,5,3,0,0],[7,2018,5,4,4,0],[7,2018,6,2,4,1],[7,2018,6,4,0,0],[7,2018,6,5,1,1],[7,2018,7,4,2,0],[7,2018,7,5,4,0],[7,2018,8,4,0,0],[7,2018,8,5,4,0],[7,2018,10,4,1,1],[7,2018,11,5,4,0],[7,2018,12,4,3,0],[7,2019,1,4,3,0],[7,2019,1,5,0,1],[7,2019,3,3,0,0],[7,2019,3,4,0,0],[7,2019,3,4,4,0],[7,2019,4,5,3,1],[7,2019,6,3,4,0],[7,2019,6,4,0,2],[7,2019,6,4,2,1],[7,2019,8,4,4,0],[7,2019,10,5,0,0],[7,2019,11,4,1,1],[7,2019,12,3,3,1],[7,2020,6,5,1,0],[7,2020,8,4,0,0],[7,2020,9,5,1,0],[7,2020,9,5,4,0],[7,2021,4,5,0,0],[7,2021,6,5,0,0],[7,2021,6,5,3,0],[7,2021,8,5,3,0],[7,2021,11,5,2,0],[7,2021,11,5,3,0],[7,2022,3,4,4,0],[7,2022,5,4,1,4],[7,2022,8,5,0,1],[7,2022,8,5,1,0],[8,2013,3,5,2,0],[8,2013,4,5,2,0],[8,2013,6,3,3,0],[8,2013,7,5,0,0],[8,2014,3,4,3,0],[8,2014,5,4,1,0],[8,2014,5,5,2,0],[8,2014,7,4,1,0],[8,2014,7,4,4,0],[8,2014,8,3,1,0],[8,2014,8,4,1,1],[8,2014,8,5,4,0],[8,2014,8,5,4,3],[8,2014,11,3,1,0],[8,2015,1,1,0,0],[8,2015,1,5,1,2],[8,2015,2,4,4,1],[8,2015,4,3,0,0],[8,2015,5,4,0,0],[8,2015,6,5,3,0],[8,2015,6,5,4,0],[8,2015,7,4,0,0],[8,2015,7,5,1,0],[8,2015,7,5,1,2],[8,2015,7,5,4,0],[8,2015,8,4,3,0],[8,2015,8,5,2,0],[8,2015,8,5,3,0],[8,2015,9,4,3,0],[8,2015,12,5,3,0],[8,2016,2,5,0,0],[8,2016,3,5,3,0],[8,2016,4,3,2,1],[8,2016,4,4,3,0],[8,2016,5,4,4,0],[8,2016,6,5,1,0],[8,2016,6,5,2,0],[8,2016,7,5,0,0],[8,2016,7,5,1,0],[8,2016,7,5,2,0],[8,2016,7,5,3,0],[8,2016,7,5,3,0],[8,2016,8,4,0,1],[8,2016,8,5,0,0],[8,2016,8,5,1,0],[8,2016,8,5,2,2],[8,2016,8,5,4,1],[8,2016,9,5,1,0],[8,2016,11,5,4,0],[8,2017,4,4,4,0],[8,2017,4,5,2,0],[8,2017,4,5,3,1],[8,2017,5,3,4,0],[8,2017,6,5,3,2],[8,2017,7,4,4,0],[8,2017,8,4,1,0],[8,2017,8,4,2,0],[8,2017,8,4,3,0],[8,2017,8,5,0,0],[8,2017,8,5,0,0],[8,2017,8,5,4,0],[8,2017,9,4,2,0],[8,2017,11,5,2,0],[8,2017,12,4,0,0],[8,2017,12,4,4,0],[8,2018,1,4,0,0],[8,2018,1,5,3,2],[8,2018,2,3,3,0],[8,2018,3,4,1,0],[8,2018,3,4,2,2],[8,2018,5,2,0,0],[8,2018,5,3,2,0],[8,2018,7,4,4,0],[8,2018,7,5,4,0],[8,2018,8,4,0,0],[8,2018,10,5,4,0],[8,2018,11,5,2,0],[8,2018,12,3,2,0],[8,2019,3,5,4,0],[8,2019,7,4,2,4],[8,2019,7,5,3,0],[8,2019,7,5,4,0],[8,2019,7,5,4,0],[8,2019,8,2,1,0],[8,2019,11,4,0,1],[8,2019,11,5,3,0],[8,2019,12,5,2,0],[8,2020,3,5,4,0],[8,2020,8,4,3,0],[8,2020,8,5,0,0],[8,2020,10,5,3,0],[8,2022,8,4,0,1],[8,2022,8,5,1,0],[8,2022,9,2,2,0],[9,2012,1,2,4,0],[9,2012,4,4,2,0],[9,2012,5,5,0,1],[9,2012,7,5,2,0],[9,2012,7,5,3,0],[9,2013,6,5,0,0],[9,2013,7,3,1,0],[9,2013,8,5,0,0],[9,2013,10,5,3,0],[9,2013,12,5,4,0],[9,2014,1,3,2,0],[9,2014,1,4,4,0],[9,2014,3,5,1,0],[9,2014,4,5,1,0],[9,2014,7,5,4,0],[9,2014,8,4,4,0],[9,2014,8,4,4,0],[9,2014,8,5,4,0],[9,2014,9,5,4,0],[9,2015,5,2,2,1],[9,2015,5,4,4,0],[9,2015,5,5,2,0],[9,2015,6,4,4,0],[9,2015,6,5,1,0],[9,2015,6,5,3,0],[9,2015,7,4,2,2],[9,2015,7,5,1,0],[9,2015,8,4,1,0],[9,2015,9,5,1,0],[9,2015,12,2,4,0],[9,2015,12,5,3,0],[9,2015,12,5,3,0],[9,2016,1,5,0,0],[9,2016,1,5,2,0],[9,2016,2,4,0,0],[9,2016,2,4,3,0],[9,2016,2,5,3,0],[9,2016,3,2,2,2],[9,2016,3,3,1,0],[9,2016,3,5,4,0],[9,2016,4,5,0,3],[9,2016,5,3,2,0],[9,2016,5,4,0,0],[9,2016,5,5,0,0],[9,2016,5,5,4,0],[9,2016,7,5,2,0],[9,2016,8,4,3,0],[9,2016,8,4,3,0],[9,2016,9,4,3,0],[9,2016,10,4,2,0],[9,2016,10,4,3,0],[9,2016,11,4,0,1],[9,2016,11,5,2,0],[9,2016,12,3,1,1],[9,2017,4,4,4,0],[9,2017,4,5,0,0],[9,2017,5,5,1,0],[9,2017,6,5,0,0],[9,2017,7,4,0,2],[9,2017,7,4,2,1],[9,2017,8,4,0,0],[9,2017,8,4,3,0],[9,2017,8,5,1,2],[9,2017,9,3,1,1],[9,2017,9,4,2,0],[9,2017,9,5,2,0],[9,2017,10,3,4,0],[9,2017,10,5,1,0],[9,2017,11,5,3,0],[9,2017,12,5,2,0],[9,2018,2,5,2,0],[9,2018,3,5,4,2],[9,2018,4,4,0,1],[9,2018,5,5,1,1],[9,2018,6,5,2,0],[9,2018,7,5,4,0],[9,2018,8,5,0,3],[9,2018,8,5,2,2],[9,2018,9,3,2,1],[9,2018,12,5,3,0],[9,2019,3,5,3,2],[9,2019,4,4,3,1],[9,2019,4,4,4,0],[9,2019,6,5,3,0],[9,2019,7,5,0,0],[9,2019,7,5,0,4],[9,2019,11,1,2,1],[9,2020,6,5,4,0],[9,2020,7,4,4,0],[9,2020,8,3,2,0],[9,2021,6,5,0,0],[9,2021,7,5,0,0],[9,2021,10,5,3,0],[9,2021,11,5,2,0],[9,2022,1,4,0,2],[9,2022,2,5,0,0],[9,2022,3,5,0,0],[9,2022,3,5,1,1],[9,2022,5,1,2,4],[9,2022,10,5,2,0],[10,2012,5,5,2,1],[10,2013,6,5,0,0],[10,2013,6,5,4,0],[10,2013,7,4,0,0],[10,2013,10,5,3,0],[10,2013,12,3,2,0],[10,2014,3,5,3,0],[10,2014,4,5,0,0],[10,2014,8,3,0,1],[10,2014,8,5,0,0],[10,2014,8,5,1,0],[10,2014,8,5,4,0],[10,2014,9,5,3,0],[10,2014,11,4,4,0],[10,2015,5,3,2,0],[10,2015,7,3,4,0],[10,2015,7,4,4,0],[10,2015,7,5,3,0],[10,2015,7,5,4,0],[10,2015,8,5,2,0],[10,2015,9,3,1,0],[10,2015,12,4,2,0],[10,2016,1,3,2,0],[10,2016,2,4,3,0],[10,2016,3,4,2,0],[10,2016,3,5,0,0],[10,2016,4,3,3,0],[10,2016,4,5,4,0],[10,2016,5,5,0,0],[10,2016,5,5,2,0],[10,2016,6,3,1,0],[10,2016,6,5,3,0],[10,2016,7,5,0,0],[10,2016,7,5,3,0],[10,2016,8,4,0,0],[10,2016,8,4,2,0],[10,2016,8,4,2,2],[10,2016,8,4,3,0],[10,2016,8,5,0,0],[10,2016,8,5,1,0],[10,2016,8,5,1,1],[10,2016,8,5,1,2],[10,2016,8,5,3,0],[10,2016,9,4,2,0],[10,2016,10,5,2,0],[10,2016,11,5,2,0],[10,2016,12,4,3,1],[10,2017,3,5,1,0],[10,2017,3,5,2,0],[10,2017,4,4,0,0],[10,2017,4,4,2,0],[10,2017,4,5,0,0],[10,2017,5,5,1,0],[10,2017,6,5,4,0],[10,2017,6,5,4,0],[10,2017,7,5,2,0],[10,2017,7,5,3,1],[10,2017,8,3,4,0],[10,2017,8,5,4,0],[10,2017,9,1,0,1],[10,2017,9,4,0,3],[10,2017,10,4,3,0],[10,2017,10,5,3,0],[10,2017,12,5,3,0],[10,2018,1,5,0,0],[10,2018,2,5,2,0],[10,2018,5,3,2,0],[10,2018,5,4,1,0],[10,2018,5,4,2,0],[10,2018,5,4,4,0],[10,2018,5,5,0,0],[10,2018,5,5,0,0],[10,2018,5,5,1,0],[10,2018,5,5,1,0],[10,2018,5,5,1,0],[10,2018,5,5,1,0],[10,2018,5,5,3,0],[10,2018,5,5,4,0],[10,2018,5,5,4,0],[10,2018,7,3,1,0],[10,2018,7,5,1,0],[10,2018,7,5,1,2],[10,2018,7,5,2,0],[10,2018,10,5,1,0],[10,2019,3,5,2,0],[10,2019,3,5,3,0],[10,2019,3,5,3,0],[10,2019,4,3,0,0],[10,2019,6,4,2,2],[10,2019,7,5,1,0],[10,2019,7,5,1,0],[10,2019,8,3,4,0],[10,2019,8,5,1,0],[10,2019,8,5,1,0],[10,2019,9,3,4,0],[10,2019,10,5,0,0],[10,2019,11,4,4,4],[10,2020,1,4,2,0],[10,2020,10,5,0,0],[10,2020,10,5,2,0],[10,2021,4,5,0,0],[10,2021,6,3,2,0],[10,2021,6,5,3,0],[10,2021,10,5,1,0],[10,2021,11,5,0,0],[10,2021,11,5,4,0],[10,2022,3,4,0,0],[10,2022,5,5,4,4],[10,2022,8,3,2,0],[10,2022,8,4,4,1],[10,2022,9,4,0,0],[11,2012,4,3,1,0],[11,2013,8,5,3,0],[11,2013,9,4,4,3],[11,2014,1,4,0,0],[11,2014,4,5,2,0],[11,2014,5,4,2,0],[11,2014,5,5,4,0],[11,2014,6,4,3,0],[11,2014,6,5,4,0],[11,2014,7,4,1,0],[11,2014,8,4,2,0],[11,2014,8,5,1,0],[11,2014,8,5,2,0],[11,2014,9,4,1,0],[11,2015,1,3,4,1],[11,2015,2,5,1,1],[11,2015,5,4,3,0],[11,2015,5,5,2,0],[11,2015,6,4,1,4],[11,2015,6,4,4,0],[11,2015,7,3,1,0],[11,2015,7,3,1,0],[11,2015,7,5,3,0],[11,2015,8,4,1,1],[11,2015,8,5,0,0],[11,2015,11,4,3,0],[11,2015,12,5,3,0],[11,2016,1,4,1,0],[11,2016,1,5,4,0],[11,2016,2,5,1,0],[11,2016,3,4,0,0],[11,2016,3,4,0,0],[11,2016,3,5,0,0],[11,2016,3,5,2,2],[11,2016,5,5,0,0],[11,2016,5,5,3,0],[11,2016,6,4,0,0],[11,2016,6,5,3,0],[11,2016,7,4,0,0],[11,2016,8,4,1,1],[11,2016,8,5,0,0],[11,2016,8,5,0,2],[11,2016,8,5,1,0],[11,2016,8,5,1,0],[11,2016,9,5,4,0],[11,2016,10,5,0,2],[11,2016,11,2,0,0],[11,2016,11,5,1,0],[11,2016,12,4,0,0],[11,2017,1,4,1,2],[11,2017,2,5,3,0],[11,2017,4,2,2,0],[11,2017,4,5,4,0],[11,2017,5,4,0,0],[11,2017,5,4,4,0],[11,2017,5,5,1,0],[11,2017,6,4,4,0],[11,2017,7,5,1,0],[11,2017,7,5,2,0],[11,2017,8,5,0,1],[11,2017,8,5,4,3],[11,2017,9,4,2,3],[11,2017,9,5,1,0],[11,2017,10,5,3,3],[11,2017,12,4,2,0],[11,2018,1,4,1,0],[11,2018,3,3,2,0],[11,2018,3,5,2,2],[11,2018,4,5,4,1],[11,2018,7,4,1,0],[11,2018,7,5,2,0],[11,2018,7,5,2,0],[11,2018,7,5,3,0],[11,2018,8,4,4,0],[11,2018,8,5,0,0],[11,2018,8,5,1,0],[11,2018,8,5,2,0],[11,2018,8,5,3,0],[11,2018,8,5,4,0],[11,2018,10,4,0,0],[11,2018,11,5,0,0],[11,2019,1,5,2,0],[11,2019,3,4,2,0],[11,2019,5,3,0,0],[11,2019,6,4,1,0],[11,2019,6,4,4,2],[11,2019,6,5,1,1],[11,2019,7,4,0,0],[11,2019,7,4,3,0],[11,2019,8,4,3,0],[11,2019,8,5,3,0],[11,2019,8,5,3,0],[11,2019,10,5,3,0],[11,2019,11,4,3,4],[11,2020,7,5,1,0],[11,2020,7,5,2,0],[11,2020,8,5,4,0],[11,2020,10,5,1,0],[11,2020,10,5,4,0],[11,2021,2,5,4,0],[11,2021,4,5,0,0],[11,2021,6,2,2,0],[11,2021,7,3,3,0],[11,2021,11,5,0,0],[11,2022,1,5,2,2],[11,2022,3,5,0,0],[11,2022,6,5,1,0],[11,2022,8,5,0,0],[11,2022,8,5,4,3],[11,2022,9,3,3,0],[11,2022,12,5,4,0],[12,2012,7,4,3,0],[12,2013,9,4,0,1],[12,2013,10,5,1,0],[12,2014,5,5,2,0],[12,2014,8,4,4,0],[12,2015,6,5,0,0],[12,2015,6,5,4,0],[12,2015,7,4,4,0],[12,2015,8,3,2,0],[12,2015,8,4,1,0],[12,2015,8,5,0,0],[12,2015,8,5,1,0],[12,2015,8,5,3,0],[12,2015,10,3,1,0],[12,2015,10,4,4,0],[12,2015,12,3,1,0],[12,2015,12,4,0,0],[12,2016,1,5,2,0],[12,2016,3,4,1,2],[12,2016,4,4,3,0],[12,2016,5,5,4,0],[12,2016,6,2,2,0],[12,2016,7,4,3,0],[12,2016,8,4,0,0],[12,2016,8,4,0,0],[12,2016,9,4,2,0],[12,2016,9,4,2,2],[12,2016,11,5,4,0],[12,2017,4,3,2,0],[12,2017,5,4,1,0],[12,2017,8,4,4,0],[12,2017,8,5,0,0],[12,2018,1,5,3,2],[12,2018,4,4,0,0],[12,2018,5,5,3,0],[12,2018,6,3,3,0],[12,2018,7,5,4,0],[12,2018,8,5,2,0],[12,2018,8,5,3,0],[12,2018,9,4,1,0],[12,2018,12,4,4,3],[12,2019,8,4,2,0],[12,2020,6,4,0,0],[12,2020,9,4,2,0],[12,2020,10,4,2,0],[12,2022,12,5,2,1],[13,2012,1,5,1,0],[13,2012,4,3,4,0],[13,2013,1,5,3,0],[13,2013,2,1,3,2],[13,2013,3,5,4,0],[13,2013,6,5,3,0],[13,2013,9,1,1,1],[13,2013,9,3,0,1],[13,2014,4,3,3,0],[13,2014,5,4,1,0],[13,2014,8,5,2,0],[13,2015,3,5,3,0],[13,2015,7,4,4,0],[13,2015,8,2,4,0],[13,2015,8,5,1,0],[13,2015,8,5,2,0],[13,2015,8,5,4,0],[13,2015,11,3,2,0],[13,2015,12,4,2,0],[13,2016,5,3,1,0],[13,2016,6,4,1,1],[13,2016,6,5,0,0],[13,2016,7,5,3,3],[13,2016,8,4,3,0],[13,2016,8,4,4,0],[13,2016,9,4,0,0],[13,2016,9,5,2,0],[13,2016,9,5,4,0],[13,2016,10,3,0,0],[13,2017,7,5,0,0],[13,2017,8,5,0,0],[13,2017,8,5,4,0],[13,2017,11,4,3,2],[13,2018,4,5,3,0],[13,2018,5,5,0,0],[13,2018,5,5,4,0],[13,2018,8,4,1,0],[13,2018,8,4,3,0],[13,2018,8,5,2,0],[13,2018,9,4,3,0],[13,2018,11,4,2,0],[13,2018,12,5,3,3],[13,2019,3,5,1,0],[13,2019,7,5,0,0],[13,2019,7,5,4,3],[13,2019,8,4,2,0],[13,2019,11,5,3,4],[13,2020,7,5,0,0],[13,2020,9,5,2,0],[13,2020,10,5,0,0],[13,2020,10,5,2,0],[13,2021,11,3,2,0],[13,2022,4,4,2,0],[13,2022,8,5,0,0],[13,2022,10,5,2,0],[14,2012,10,4,2,0],[14,2013,3,5,4,0],[14,2013,9,4,0,1],[14,2013,9,5,1,1],[14,2014,9,5,1,0],[14,2014,9,5,3,0],[14,2015,1,5,1,1],[14,2015,3,4,1,4],[14,2015,4,4,4,0],[14,2015,4,5,2,1],[14,2015,6,3,2,2],[14,2015,6,5,1,0],[14,2015,6,5,4,0],[14,2015,7,5,2,1],[14,2015,8,5,1,0],[14,2015,8,5,2,0],[14,2015,12,4,3,0],[14,2016,2,3,0,0],[14,2016,5,2,4,0],[14,2016,6,2,4,0],[14,2016,6,5,1,0],[14,2016,6,5,2,1],[14,2016,7,5,0,3],[14,2016,8,2,1,0],[14,2016,8,4,1,0],[14,2016,11,5,2,2],[14,2017,2,5,4,0],[14,2017,5,5,1,0],[14,2017,5,5,1,4],[14,2017,6,5,4,0],[14,2017,7,5,0,0],[14,2017,8,5,1,0],[14,2017,10,5,0,0],[14,2018,5,4,4,0],[14,2018,7,5,3,0],[14,2018,10,5,1,0],[14,2018,12,5,1,0],[14,2019,7,3,0,0],[14,2019,7,3,0,3],[14,2019,7,5,2,0],[14,2019,8,4,4,0],[14,2019,9,5,0,0],[14,2020,6,4,0,0],[14,2020,8,5,3,0],[14,2020,10,5,4,0],[14,2021,11,5,1,0],[14,2022,4,5,3,0],[15,2012,9,4,3,0],[15,2012,10,5,1,0],[15,2013,1,5,0,0],[15,2013,9,5,3,0],[15,2014,6,4,1,0],[15,2014,8,5,1,0],[15,2014,9,5,2,0],[15,2015,4,5,4,0],[15,2015,5,5,0,0],[15,2015,6,3,1,0],[15,2015,6,4,3,0],[15,2015,7,4,3,1],[15,2015,8,5,3,0],[15,2015,10,5,1,0],[15,2016,1,5,0,0],[15,2016,3,4,0,2],[15,2016,4,4,3,0],[15,2016,4,5,1,4],[15,2016,6,5,1,0],[15,2016,7,4,0,0],[15,2016,7,5,4,0],[15,2016,8,1,2,0],[15,2016,9,1,1,3],[15,2016,9,5,4,0],[15,2017,4,2,4,0],[15,2017,5,5,2,0],[15,2017,5,5,4,0],[15,2017,6,5,3,0],[15,2017,8,3,4,0],[15,2017,8,4,0,0],[15,2017,8,5,3,0],[15,2017,8,5,3,1],[15,2017,12,4,3,0],[15,2018,1,1,3,2],[15,2018,5,5,2,0],[15,2018,5,5,2,0],[15,2018,7,5,4,0],[15,2018,8,5,0,0],[15,2018,10,4,4,0],[15,2018,12,5,1,0],[15,2019,7,2,1,3],[15,2019,7,5,0,0],[15,2019,10,4,4,0],[15,2019,10,5,1,1],[15,2020,6,4,1,0],[15,2020,7,3,4,0],[15,2020,10,5,2,0],[15,2020,10,5,2,0],[15,2022,4,4,4,0],[16,2012,5,5,4,0],[16,2013,2,5,0,0],[16,2013,9,5,1,0],[16,2014,9,5,0,0],[16,2014,10,5,0,0],[16,2015,3,5,1,0],[16,2015,6,5,0,1],[16,2015,8,5,4,0],[16,2015,9,5,3,0],[16,2015,12,5,2,0],[16,2016,2,5,0,0],[16,2016,2,5,0,0],[16,2016,4,5,1,0],[16,2016,4,5,4,0],[16,2016,5,4,4,0],[16,2016,6,4,0,0],[16,2016,6,4,4,0],[16,2016,6,5,0,0],[16,2016,7,5,2,0],[16,2016,7,5,2,0],[16,2016,8,4,0,0],[16,2016,8,4,3,0],[16,2016,9,5,0,0],[16,2016,9,5,1,1],[16,2016,10,4,1,0],[16,2017,5,5,0,0],[16,2017,7,5,1,0],[16,2017,7,5,4,0],[16,2017,8,5,2,0],[16,2017,8,5,4,0],[16,2017,9,4,0,0],[16,2018,1,4,1,0],[16,2018,1,4,4,0],[16,2018,1,5,1,0],[16,2018,2,4,1,0],[16,2018,6,5,4,0],[16,2018,7,5,0,0],[16,2018,8,3,3,0],[16,2018,8,4,2,0],[16,2018,8,4,4,0],[16,2018,12,3,3,3],[16,2019,7,4,0,1],[16,2019,7,4,4,0],[16,2019,8,4,2,0],[16,2019,10,3,1,0],[16,2020,6,3,0,0],[16,2021,2,5,2,0],[16,2022,8,4,2,0],[16,2022,8,5,0,0],[17,2012,7,2,1,0],[17,2013,2,4,4,0],[17,2014,4,5,4,0],[17,2014,6,5,3,0],[17,2014,7,3,3,0],[17,2014,7,4,3,0],[17,2015,1,5,3,1],[17,2015,3,4,1,0],[17,2015,8,4,0,0],[17,2015,8,5,1,0],[17,2015,9,5,2,0],[17,2015,10,5,0,0],[17,2015,10,5,4,0],[17,2015,12,4,2,0],[17,2015,12,4,2,0],[17,2016,2,3,4,0],[17,2016,2,4,4,0],[17,2016,4,5,3,0],[17,2016,4,5,3,0],[17,2016,5,3,2,0],[17,2016,8,3,4,0],[17,2016,8,5,0,0],[17,2016,8,5,3,0],[17,2016,12,5,4,1],[17,2017,4,3,2,0],[17,2017,5,3,0,0],[17,2017,5,4,3,0],[17,2017,7,5,3,0],[17,2017,8,4,0,3],[17,2017,8,5,0,0],[17,2017,8,5,3,0],[17,2017,9,4,1,0],[17,2017,9,5,2,1],[17,2017,10,4,3,0],[17,2018,1,5,4,0],[17,2018,2,4,4,0],[17,2018,6,3,0,0],[17,2018,7,5,1,0],[17,2018,7,5,4,0],[17,2018,8,3,4,0],[17,2018,8,5,1,0],[17,2018,8,5,1,0],[17,2019,1,5,2,0],[17,2019,6,5,3,0],[17,2021,10,4,0,1],[17,2022,2,3,0,0],[17,2022,7,5,2,0],[17,2022,8,3,3,0],[18,2012,5,5,4,0],[18,2012,7,4,1,0],[18,2013,2,5,1,0],[18,2013,3,5,4,0],[18,2013,5,5,3,0],[18,2013,6,5,3,0],[18,2013,7,5,0,0],[18,2014,8,5,2,0],[18,2015,3,3,4,0],[18,2015,8,5,2,0],[18,2015,10,5,0,0],[18,2015,12,3,3,0],[18,2015,12,4,3,0],[18,2016,2,2,1,0],[18,2016,2,3,3,0],[18,2016,4,3,1,0],[18,2016,4,5,0,0],[18,2016,4,5,4,0],[18,2016,5,1,0,0],[18,2016,6,5,3,0],[18,2016,8,4,3,0],[18,2016,8,5,0,0],[18,2016,8,5,1,0],[18,2016,8,5,3,0],[18,2017,4,4,4,0],[18,2017,5,4,3,0],[18,2017,5,5,4,0],[18,2017,6,5,0,0],[18,2017,8,5,0,0],[18,2017,9,3,0,0],[18,2017,10,5,1,0],[18,2018,1,4,1,0],[18,2018,1,5,3,0],[18,2018,2,5,0,0],[18,2018,6,2,2,0],[18,2018,6,4,4,0],[18,2018,8,2,2,2],[18,2018,8,4,1,0],[18,2018,8,5,1,0],[18,2019,1,2,4,0],[18,2019,7,5,2,1],[18,2019,10,4,4,0],[18,2021,4,4,0,2],[18,2022,8,4,0,0],[19,2012,5,5,0,0],[19,2012,7,5,2,0],[19,2012,12,5,0,0],[19,2015,3,5,3,0],[19,2015,7,5,1,0],[19,2015,10,3,1,0],[19,2015,10,4,4,0],[19,2015,12,5,0,3],[19,2016,2,4,3,0],[19,2016,2,5,0,0],[19,2016,4,3,4,0],[19,2016,4,5,1,1],[19,2016,4,5,3,0],[19,2016,7,5,4,0],[19,2016,8,2,3,0],[19,2016,8,4,1,0],[19,2016,8,5,1,0],[19,2016,8,5,4,1],[19,2016,10,4,2,0],[19,2016,12,5,0,0],[19,2016,12,5,2,1],[19,2017,6,4,2,0],[19,2017,7,5,3,0],[19,2017,8,4,0,0],[19,2017,8,4,1,0],[19,2017,8,4,1,2],[19,2017,8,5,0,3],[19,2017,9,5,0,1],[19,2017,10,4,4,0],[19,2018,1,5,1,0],[19,2018,1,5,3,0],[19,2018,2,4,1,0],[19,2018,2,4,2,0],[19,2018,4,4,4,0],[19,2018,6,4,4,0],[19,2018,6,5,3,0],[19,2018,7,5,0,4],[19,2018,7,5,1,0],[19,2018,8,5,4,0],[19,2019,1,4,4,0],[19,2019,2,4,3,0],[19,2019,3,5,4,0],[19,2019,7,3,1,1],[19,2019,10,4,2,0],[19,2019,11,4,2,0],[19,2020,7,4,4,0],[19,2021,10,5,0,1],[19,2021,12,5,2,0],[19,2022,8,3,4,0]],"G":{"n":[1,4,5,2,3,11,7,0,10,9,6,8,15,16,12,13,17,19,14,18],"p":[[0.2833,0.5603],[0.1425,0.4079],[0.3573,0.4495],[0.2038,0.6601],[0.0422,0.6383],[0.7523,0.496],[0.883,0.4923],[0.0,0.4885],[0.8679,0.2282],[0.7731,0.3385],[0.9614,0.2738],[1.0,0.4398],[0.4226,0.2621],[0.4925,0.5502],[0.5469,0.1774],[0.4698,0.0181],[0.6926,0.9564],[0.5635,0.9191],[0.3305,0.0],[0.436,1.0]],"f":[["2012-2022",912,503],["2017-2019",374,196],["2020-2021",64,37],["2022",45,28],["2012",19,11],["2013",40,21],["2014",67,36],["2015",124,69],["2016",179,105],["2017",136,76],["2018",149,70],["2019",89,50],["2020",37,20],["2021",27,17],["2022",45,28]],"v":[[128,55,12,11,1,5,13,17,14,13,24,18,7,5,11],[121,45,6,3,3,6,11,21,26,15,21,9,4,2,3],[120,53,13,6,3,3,6,14,22,20,16,17,8,5,6],[123,54,8,8,0,3,10,15,25,20,22,12,4,4,8],[119,47,12,11,0,6,9,14,20,17,19,11,7,5,11],[111,45,10,7,1,2,11,13,22,16,16,13,5,5,7],[102,39,10,4,2,4,9,13,21,11,15,13,4,6,4],[111,49,4,11,4,4,5,11,23,21,19,9,3,1,11],[111,50,9,5,1,5,8,8,25,17,20,13,3,6,5],[100,33,7,6,5,5,9,13,22,16,10,7,3,4,6],[84,29,4,3,2,6,13,13,14,13,5,11,1,3,3],[94,38,4,3,0,4,10,16,19,16,13,9,4,0,3],[49,20,4,1,2,2,3,7,10,9,7,4,4,0,1],[49,20,2,2,1,2,2,5,15,6,10,4,1,1,2],[46,14,3,1,1,2,2,12,11,4,9,1,3,0,1],[55,18,5,3,2,6,3,8,10,4,9,5,4,1,3],[48,20,1,3,1,1,4,9,9,10,8,2,0,1,3],[49,24,3,1,3,0,0,5,13,8,10,6,1,2,1],[47,16,4,1,1,3,2,11,9,7,4,5,3,1,1],[44,18,1,1,2,5,1,5,11,7,8,3,0,1,1]],"m":[[101,42,10,10,1,5,12,11,10,9,19,14,6,4,10],[92,36,4,3,2,4,7,17,19,12,16,8,2,2,3],[89,40,9,4,2,2,4,9,19,14,13,13,5,4,4],[84,39,5,6,0,2,5,9,18,14,18,7,3,2,6],[89,38,7,7,0,5,6,9,17,12,16,10,4,3,7],[87,35,9,5,1,1,9,10,17,12,12,11,4,5,5],[79,27,8,4,1,3,9,11,16,10,7,10,3,5,4],[82,33,4,9,3,3,4,9,17,13,14,6,3,1,9],[79,31,7,5,1,5,7,4,19,16,6,9,2,5,5],[79,22,6,5,3,3,8,12,20,12,5,5,2,4,5],[67,24,2,3,2,6,9,13,8,11,3,10,0,2,3],[66,27,4,3,0,2,8,8,14,11,10,6,4,0,3],[41,15,4,1,2,1,2,7,9,7,5,3,4,0,1],[41,18,1,1,1,1,2,4,13,6,9,3,1,0,1],[42,12,3,1,1,2,2,11,10,4,7,1,3,0,1],[41,14,4,1,1,5,2,6,8,3,6,5,3,1,1],[39,15,1,3,1,1,3,7,8,9,4,2,0,1,3],[35,16,2,1,2,0,0,5,9,6,6,4,0,2,1],[35,10,4,1,1,3,1,8,7,4,3,3,3,1,1],[34,15,1,1,2,1,0,5,9,5,7,3,0,1,1]],"r":[[1,2,1,1,15,3,1,4,11,13,2,1,1,1,1],[2,7,10,14,7,5,7,1,1,12,5,8,15,7,14],[5,4,2,13,8,14,11,10,4,5,6,2,2,2,13],[6,1,7,8,0,16,10,7,5,2,1,9,6,12,8],[7,5,9,3,0,4,6,11,10,6,3,6,10,6,3],[3,3,3,6,12,19,3,9,8,3,4,3,4,5,6],[4,9,4,4,9,8,2,3,6,9,12,4,13,3,4],[9,8,11,2,2,12,13,12,7,4,8,12,11,13,2],[8,6,5,5,11,2,9,20,2,1,14,7,14,4,5],[10,12,6,12,1,7,8,6,3,7,16,13,12,10,12],[11,10,17,18,4,1,4,2,19,8,20,5,0,16,18],[12,11,15,15,0,17,5,8,12,14,7,11,7,0,15],[14,14,8,11,3,18,12,18,15,10,17,14,3,0,11],[13,13,20,16,13,9,15,19,9,17,9,17,16,0,16],[15,20,14,20,17,13,14,5,14,18,11,20,9,0,20],[17,17,12,9,16,6,16,17,20,20,15,10,5,8,9],[16,18,18,7,14,10,18,13,16,11,18,19,0,15,7],[18,15,16,17,6,0,0,14,17,15,13,16,0,11,17],[20,19,13,10,10,15,17,15,18,16,19,15,8,9,10],[19,16,19,19,5,11,0,16,13,19,10,18,0,14,19]],"e":[[0,1,[36,13,3,2,0,3,4,7,4,2,7,4,1,2,2]],[0,4,[33,14,4,5,0,3,5,1,1,2,8,4,2,2,5]],[8,5,[33,13,4,2,0,0,3,0,11,5,2,6,2,2,2]],[7,4,[31,16,0,3,0,1,2,4,5,7,8,1,0,0,3]],[0,2,[30,15,3,1,0,1,3,3,4,2,6,7,3,0,1]],[0,3,[28,12,3,3,0,1,3,3,3,2,6,4,2,1,3]],[3,4,[28,13,1,1,0,1,2,3,7,5,7,1,1,0,1]],[7,1,[27,10,1,2,1,0,2,5,6,6,3,1,1,0,2]],[6,8,[27,9,4,3,0,2,2,3,4,5,2,2,0,4,3]],[6,5,[26,12,3,1,0,0,4,2,4,4,4,4,0,3,1]],[9,8,[26,6,3,1,1,2,4,1,8,6,0,0,0,3,1]],[7,0,[25,10,1,5,1,1,2,2,3,4,4,2,1,0,5]],[3,1,[25,9,1,1,0,1,2,4,7,2,5,2,0,1,1]],[1,2,[25,8,2,1,2,0,2,4,6,1,4,3,2,0,1]],[6,11,[25,9,1,1,0,1,3,4,6,3,4,2,1,0,1]],[7,3,[23,10,1,3,0,0,1,3,5,4,5,1,1,0,3]],[4,1,[23,12,1,0,0,2,2,4,2,4,6,2,0,1,0]],[10,6,[23,6,0,0,0,2,5,6,4,2,1,3,0,0,0]],[7,2,[22,7,3,2,1,2,0,1,6,2,3,2,2,1,2]],[4,2,[22,10,1,2,0,1,1,2,5,3,2,5,0,1,2]],[10,9,[22,7,1,2,2,1,4,3,2,3,1,3,0,1,2]],[11,5,[22,10,2,1,0,0,2,3,4,2,7,1,2,0,1]],[3,2,[21,11,2,1,0,0,0,4,3,6,3,2,1,1,1]],[10,8,[21,10,0,0,1,3,1,2,4,5,0,5,0,0,0]],[10,5,[21,8,2,1,1,0,2,5,2,4,0,4,0,2,1]],[9,5,[21,7,2,1,1,1,2,1,6,3,3,1,1,1,1]],[6,9,[18,4,2,1,0,1,3,2,5,2,0,2,0,2,1]],[16,19,[17,6,0,0,1,1,0,5,4,4,2,0,0,0,0]],[11,8,[16,6,1,3,0,0,3,1,2,2,2,2,1,0,3]],[15,18,[16,4,2,1,0,3,0,2,4,1,1,2,1,1,1]],[13,19,[16,7,0,0,1,1,0,2,5,1,5,1,0,0,0]],[18,12,[15,6,2,1,1,0,1,2,2,2,2,2,2,0,1]],[16,17,[15,6,1,1,1,0,0,2,4,4,2,0,0,1,1]],[14,12,[14,5,2,0,0,0,1,3,3,3,2,0,2,0,0]],[13,17,[14,7,0,1,1,0,0,1,4,2,4,1,0,0,1]],[19,17,[14,7,0,0,2,0,0,1,4,1,3,3,0,0,0]],[10,11,[13,3,0,0,0,2,3,4,1,1,1,1,0,0,0]],[11,9,[13,6,0,0,0,0,1,2,4,2,2,2,0,0,0]],[14,15,[13,4,1,0,0,1,1,4,2,2,2,0,1,0,0]],[13,16,[12,5,0,1,0,1,0,2,3,2,3,0,0,0,1]],[14,18,[11,3,1,0,0,1,0,3,3,1,2,0,1,0,0]],[15,12,[11,5,2,1,0,0,1,1,1,2,1,2,2,0,1]],[2,19,[5,2,1,1,0,0,0,0,1,1,1,0,0,1,1]],[5,16,[5,4,0,0,0,0,1,0,0,1,1,2,0,0,0]],[0,9,[4,2,0,0,0,0,0,2,0,1,1,0,0,0,0]],[0,12,[4,1,1,0,0,0,0,1,1,0,1,0,1,0,0]],[0,13,[4,0,0,0,0,0,1,0,3,0,0,0,0,0,0]],[3,5,[4,2,0,0,0,0,2,0,0,1,0,1,0,0,0]],[3,13,[4,1,0,0,0,0,0,0,3,1,0,0,0,0,0]],[1,12,[4,1,0,0,0,1,0,0,2,0,0,1,0,0,0]],[2,14,[4,2,0,0,0,0,0,0,2,1,1,0,0,0,0]],[2,18,[4,3,1,0,0,0,0,0,0,1,1,1,1,0,0]],[2,12,[4,2,1,0,0,0,0,0,1,1,0,1,1,0,0]],[2,17,[4,2,1,0,0,0,0,1,0,0,1,1,0,1,0]],[6,14,[4,0,1,0,0,0,1,1,1,0,0,0,1,0,0]],[6,16,[4,0,0,1,0,0,1,1,1,0,0,0,0,0,1]],[9,14,[4,0,0,0,1,1,0,2,0,0,0,0,0,0,0]],[7,19,[3,1,1,1,0,0,0,0,0,0,1,0,0,1,1]],[0,5,[3,1,0,0,0,0,1,1,0,0,0,1,0,0,0]],[0,16,[3,0,1,1,0,0,1,0,0,0,0,0,0,1,1]],[0,17,[3,1,1,0,0,0,0,1,0,0,1,0,0,1,0]],[3,9,[3,1,0,0,0,0,0,0,2,0,1,0,0,0,0]],[3,12,[3,2,1,0,0,0,0,0,0,0,2,0,1,0,0]],[1,14,[3,0,0,0,0,0,0,2,1,0,0,0,0,0,0]],[1,15,[3,2,0,0,0,0,0,0,1,0,2,0,0,0,0]],[2,8,[3,2,0,0,0,0,0,0,1,1,1,0,0,0,0]],[10,15,[3,1,0,0,0,2,0,0,0,0,0,1,0,0,0]],[6,13,[3,1,0,1,0,0,0,0,1,0,0,1,0,0,1]],[6,17,[3,1,0,1,0,0,0,1,0,1,0,0,0,0,1]],[11,14,[3,0,0,0,0,0,1,1,1,0,0,0,0,0,0]],[9,16,[3,2,0,1,0,0,0,0,0,1,0,1,0,0,1]],[8,14,[3,1,0,0,0,1,0,0,1,0,1,0,0,0,0]],[8,12,[3,2,0,0,0,0,0,0,1,1,1,0,0,0,0]],[5,15,[3,2,1,0,0,0,0,0,0,0,1,1,1,0,0]],[15,13,[3,2,0,0,0,0,0,1,0,0,1,1,0,0,0]],[12,13,[3,2,0,0,0,0,1,0,0,1,0,1,0,0,0]],[7,8,[2,0,0,0,0,1,0,0,1,0,0,0,0,0,0]],[7,15,[2,1,0,0,1,0,0,0,0,0,0,1,0,0,0]],[7,12,[2,0,0,0,0,0,0,0,2,0,0,0,0,0,0]],[0,6,[2,2,0,0,0,0,0,0,0,1,0,1,0,0,0]],[0,14,[2,0,0,1,0,0,0,0,1,0,0,0,0,0,1]],[0,18,[2,1,1,0,0,0,0,0,0,0,0,1,1,0,0]],[3,6,[2,1,1,0,0,0,0,0,0,0,0,1,1,0,0]],[3,11,[2,1,0,0,0,0,1,0,0,0,0,1,0,0,0]],[3,18,[2,2,0,0,0,0,0,0,0,1,1,0,0,0,0]],[3,19,[2,2,0,0,0,0,0,0,0,1,1,0,0,0,0]],[4,5,[2,0,0,1,0,0,1,0,0,0,0,0,0,0,1]],[4,14,[2,1,0,0,0,0,0,0,1,0,0,1,0,0,0]],[4,15,[2,1,0,0,0,0,0,0,1,0,1,0,0,0,0]],[4,12,[2,1,0,0,0,0,0,0,1,0,0,1,0,0,0]],[4,13,[2,0,0,0,0,0,0,0,2,0,0,0,0,0,0]],[1,5,[2,1,0,0,0,0,0,1,0,1,0,0,0,0,0]],[1,18,[2,0,0,0,0,0,0,1,1,0,0,0,0,0,0]],[1,13,[2,0,0,0,0,0,0,0,2,0,0,0,0,0,0]],[1,19,[2,0,0,1,0,0,0,0,1,0,0,0,0,0,1]],[1,17,[2,1,0,0,0,0,0,1,0,0,1,0,0,0,0]],[2,6,[2,1,0,0,0,0,0,0,1,0,0,1,0,0,0]],[2,9,[2,1,0,0,0,0,0,1,0,1,0,0,0,0,0]],[2,15,[2,1,0,0,0,0,1,0,0,0,1,0,0,0,0]],[10,14,[2,0,0,0,0,1,1,0,0,0,0,0,0,0,0]],[10,12,[2,1,0,0,0,0,0,0,1,1,0,0,0,0,0]],[10,17,[2,1,0,0,0,0,0,1,0,1,0,0,0,0,0]],[6,18,[2,0,0,0,0,0,0,1,1,0,0,0,0,0,0]],[6,12,[2,1,0,0,1,0,0,0,0,1,0,0,0,0,0]],[11,16,[2,1,0,0,0,0,1,0,0,1,0,0,0,0,0]],[9,12,[2,0,0,0,0,0,0,1,1,0,0,0,0,0,0]],[9,13,[2,0,1,0,0,0,0,0,1,0,0,0,1,0,0]],[9,17,[2,1,0,0,0,0,0,0,1,1,0,0,0,0,0]],[8,15,[2,1,0,0,0,1,0,0,0,0,0,1,0,0,0]],[5,12,[2,1,0,0,0,0,0,1,0,1,0,0,0,0,0]],[14,13,[2,2,0,0,0,0,0,0,0,0,2,0,0,0,0]],[18,13,[2,1,0,0,0,0,1,0,0,0,0,1,0,0,0]]],"g":[0,0,0,0,0,1,1,0,1,1,1,1,2,3,2,2,3,3,2,3],"gu":[[373,130,0],[148,48,0],[27,10,0],[22,6,0]]}}</script>
+<script>
+'use strict';
+const D = JSON.parse(document.getElementById('D').textContent),
+  {
+    T,
+    A,
+    R,
+    P
+  } = D;
+const $ = i => document.getElementById(i),
+  MM = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'],
+  SN = ['Inverno', 'Primavera', 'Estate', 'Autunno'],
+  sea = m => Math.floor(m % 12 / 3),
+  TV = ['Non indicato', 'In coppia', 'In famiglia', 'Con amici', 'Da solo', 'Per affari'],
+  LN = ['Italiano', 'Inglese', 'Tedesco', 'Russo', 'Altre'],
+  PE = [
+    ['2017-2019', 2017, 2019, 'var(--c1)'],
+    ['2020-2021', 2020, 2021, 'var(--c2)'],
+    ['2022', 2022, 2022, 'var(--c3)']
+  ],
+  Y0 = 2012,
+  Y1 = 2022,
+  FEW = 30;
+// R: una riga per recensione [attrazione, anno, mese, voto, tipo di viaggio, lingua]
+// A: [nome, tipo, categoria TripAdvisor, voto, recensioni dichiarate, raccolte, provincia]
+const nf = new Intl.NumberFormat('it-IT', {
+    useGrouping: 'always'
+  }),
+  f = (x, d = 1) => x.toLocaleString('it-IT', {
+    minimumFractionDigits: d,
+    maximumFractionDigits: d
+  }),
+  pc = (a, b, d = 1) => b ? f(100 * a / b, d) + '%' : '–';
+
+function el(t, a, ...c) {
+  const e = document.createElement(t);
+  for (const k in a || {}) k === 'style' ? e.style.cssText = a[k] : k.startsWith('on') ? e.addEventListener(k.slice(2),
+    a[k]) : e.setAttribute(k, a[k]);
+  e.append(...c.filter(x => x != null));
+  return e
+}
+
+function sv(t, a, x) {
+  const e = document.createElementNS('http://www.w3.org/2000/svg', t);
+  for (const k in a) e.setAttribute(k, a[k]);
+  if (x != null) e.textContent = x;
+  return e
+}
+const put = (i, ...n) => $(i).replaceChildren(...n),
+  vuoto = () => el('p', {
+    class: 'vz'
+  }, 'Nessun dato con questi filtri.');
+const cnt = (rows, k, n) => {
+  const o = Array(n).fill(0);
+  for (const r of rows) o[k(r)]++;
+  return o
+};
+
+function table(h, rows, cls = 't', left = 1) {
+  return el('table', {
+    class: cls
+  }, el('thead', {}, el('tr', {}, ...h.map((x, i) => el('th', {
+    scope: 'col',
+    class: i < left ? 'l' : ''
+  }, x)))), el('tbody', {}, ...rows.map(r => el('tr', {}, ...r.map((x, i) => x instanceof Node && x.tagName ===
+    'TD' ? x : i ? el('td', {
+      class: i < left ? 'l' : ''
+    }, x) : el('th', {
+      scope: 'row',
+      class: 'l'
+    }, x))))))
+}
+const numeri = (h, rows) => {
+  const d = el('details', {}, el('summary', {}, 'Vedi i numeri'), el('div', {
+    class: 'tw'
+  }, table(h, rows)));
+  return d
+};
+
+function keep(id, h, rows) {
+  const o = $(id).querySelector('details')?.open;
+  const d = numeri(h, rows);
+  d.open = !!o;
+  put(id, d)
+}
+
+function bars(rows, max) {
+  max = max || Math.max(...rows.map(r => r.v), 1e-9);
+  return rows.map(r => el('div', {
+    class: 'br',
+    'data-tip': r.tip
+  }, el('span', {}, r.l), el('div', {
+    class: 'tr'
+  }, el('i', {
+    style: `width:calc((100% - 64px)*${r.v/max})`
+  }), el('span', {}, r.t))))
+}
+
+function cell(p, max, tip, txt) {
+  const x = max ? Math.min(1, p / max) : 0;
+  return el('td', {
+    class: 'c' + (x > .82 ? ' hi' : ''),
+    style: `--p:${(x*100).toFixed(0)}%`,
+    'data-tip': tip
+  }, txt)
+}
+const nice = m => {
+  const p = 10 ** Math.floor(Math.log10(m || 1));
+  return [1, 2, 2.5, 5, 10].map(k => k * p).find(v => v >= m / 4) || p
+};
+
+function columns(host, lab, val, o) {
+  host = $(host);
+  const W = Math.max(host.clientWidth, 280),
+    H = o.h || 250,
+    l = 44,
+    b = o.sub ? 40 : 24,
+    t = 22,
+    mx = Math.max(...val);
+  if (!mx) {
+    host.replaceChildren(vuoto());
+    return
+  }
+  const st = nice(mx),
+    top = Math.ceil(mx / st) * st,
+    s = sv('svg', {
+      viewBox: `0 0 ${W} ${H}`,
+      height: H,
+      role: 'img',
+      'aria-label': o.aria
+    }),
+    bw = (W - l) / lab.length,
+    y = v => t + (H - b - t) * (1 - v / top);
+  if (o.band)
+    for (const i of o.band) s.append(sv('rect', {
+      x: l + i * bw,
+      y: t - 14,
+      width: bw,
+      height: H - b - t + 14,
+      fill: 'var(--band)'
+    }));
+  for (let v = 0; v <= top + 1e-9; v += st) {
+    s.append(sv('line', {
+      x1: l,
+      x2: W,
+      y1: y(v),
+      y2: y(v),
+      stroke: v ? 'var(--grid)' : 'var(--base)'
+    }), sv('text', {
+      x: l - 6,
+      y: y(v) + 4,
+      'text-anchor': 'end'
+    }, o.ax(v)))
+  }
+  lab.forEach((q, i) => {
+    const w = Math.min(24, bw - 4),
+      x = l + i * bw + (bw - w) / 2,
+      yy = y(val[i]),
+      h = H - b - yy,
+      r = Math.min(4, h),
+      g = sv('g', {
+        'data-tip': o.tip(i)
+      });
+    g.append(sv('rect', {
+      x: l + i * bw,
+      y: t,
+      width: bw,
+      height: H - b - t,
+      fill: 'transparent'
+    }));
+    if (h > 0) g.append(sv('path', {
+      d: `M${x},${H-b}V${yy+r}q0,${-r} ${r},${-r}H${x+w-r}q${r},0 ${r},${r}V${H-b}Z`,
+      fill: 'var(--c1)'
+    }));
+    if (bw > 30 && val[i]) g.append(sv('text', {
+      x: x + w / 2,
+      y: yy - 5,
+      'text-anchor': 'middle',
+      class: 'v'
+    }, o.lb(val[i])));
+    g.append(sv('text', {
+      x: x + w / 2,
+      y: H - b + 16,
+      'text-anchor': 'middle'
+    }, bw > 30 ? q : String(q).slice(o.sh || 0, (o.sh || 0) + (o.sl || 2))));
+    if (o.sub && bw > 44) g.append(sv('text', {
+      x: x + w / 2,
+      y: H - b + 32,
+      'text-anchor': 'middle',
+      'font-size': 11
+    }, o.sub[i]));
+    s.append(g)
+  });
+  host.replaceChildren(s)
+}
+
+function lines(host, lab, ser, o) {
+  const W = Math.max(host.clientWidth, 200),
+    H = o.h,
+    l = o.l || 40,
+    t = 10,
+    b = 22,
+    rr = 8,
+    mx = Math.max(...ser.flatMap(s => s.v || [0]));
+  if (!mx) {
+    host.replaceChildren(vuoto());
+    return
+  }
+  const st = o.two ? mx : nice(mx),
+    top = o.two ? mx : Math.ceil(mx / st) * st,
+    x = i => l + (W - l - rr) * (lab.length > 1 ? i / (lab.length - 1) : .5),
+    y = v => t + (H - b - t) * (1 - v / top),
+    s = sv('svg', {
+      viewBox: `0 0 ${W} ${H}`,
+      height: H,
+      role: 'img',
+      'aria-label': o.aria
+    });
+  if (o.band) {
+    const d = (W - l - rr) / (lab.length - 1) / 2,
+      a = o.band[0],
+      z = o.band[o.band.length - 1];
+    s.append(sv('rect', {
+      x: x(a) - d,
+      y: t,
+      width: x(z) - x(a) + 2 * d,
+      height: H - b - t,
+      fill: 'var(--band)'
+    }))
+  }
+  for (let v = 0; v <= top + 1e-9; v += st) s.append(sv('line', {
+    x1: l,
+    x2: W - rr,
+    y1: y(v),
+    y2: y(v),
+    stroke: v ? 'var(--grid)' : 'var(--base)'
+  }), sv('text', {
+    x: l - 6,
+    y: y(v) + 4,
+    'text-anchor': 'end'
+  }, o.ax(v)));
+  lab.forEach((q, i) => {
+    if (!o.few || i === 0 || i === lab.length - 1) s.append(sv('text', {
+      x: x(i),
+      y: H - 5,
+      'text-anchor': o.few ? (i ? 'end' : 'start') : 'middle'
+    }, W < 430 && !o.few ? q[0] : q))
+  });
+  for (const k of ser)
+    if (k.v) {
+      s.append(sv('polyline', {
+        points: k.v.map((v, i) => x(i) + ',' + y(v)).join(' '),
+        fill: 'none',
+        stroke: k.c,
+        'stroke-width': 2,
+        'stroke-linejoin': 'round',
+        'stroke-linecap': 'round'
+      }))
+    }
+  const c = sv('line', {
+      y1: t,
+      y2: H - b,
+      stroke: 'var(--ink2)',
+      visibility: 'hidden'
+    }),
+    dots = ser.filter(k => k.v).map(k => [k, sv('circle', {
+      r: 4,
+      fill: k.c,
+      stroke: 'var(--s)',
+      'stroke-width': 2,
+      visibility: 'hidden'
+    })]);
+  s.append(c, ...dots.map(d => d[1]));
+  s.addEventListener('pointermove', e => {
+    const r = s.getBoundingClientRect(),
+      i = Math.max(0, Math.min(lab.length - 1, Math.round((e.clientX - r.left - l) / (W - l - rr) * (lab.length -
+        1))));
+    c.setAttribute('x1', x(i));
+    c.setAttribute('x2', x(i));
+    c.setAttribute('visibility', 'visible');
+    for (const [k, d] of dots) {
+      d.setAttribute('cx', x(i));
+      d.setAttribute('cy', y(k.v[i]));
+      d.setAttribute('visibility', 'visible')
+    }
+    tip(o.tip(i), e.clientX, e.clientY)
+  });
+  s.addEventListener('pointerleave', () => {
+    for (const n of [c, ...dots.map(d => d[1])]) n.setAttribute('visibility', 'hidden');
+    notip()
+  });
+  host.replaceChildren(s)
+}
+const TP = $('tip');
+
+function tip(t, x, y) {
+  const [a, ...b] = t.split('\n');
+  TP.replaceChildren(el('b', {}, a), b.join('\n'));
+  TP.style.display = 'block';
+  const r = TP.getBoundingClientRect();
+  TP.style.left = Math.max(6, Math.min(x + 14, innerWidth - r.width - 6)) + 'px';
+  TP.style.top = (y + r.height + 20 > innerHeight ? y - r.height - 10 : y + 14) + 'px'
+}
+const notip = () => TP.style.display = 'none';
+document.addEventListener('pointermove', e => {
+  const n = e.target.closest?.('[data-tip]');
+  if (n) tip(n.dataset.tip, e.clientX, e.clientY);
+  else if (!e.target.closest?.('svg')) notip()
+});
+document.addEventListener('scroll', notip, {
+  passive: true
+});
+// filtri
+const nR = cnt(R, r => r[0], A.length);
+for (let y = 2023; y >= 2010; y--) {
+  $('f0').append(el('option', {
+    value: y
+  }, y));
+  $('f1').append(el('option', {
+    value: y
+  }, y))
+}
+$('f0').prepend(el('option', {
+  value: '',
+  selected: ''
+}, 'Inizio'));
+$('f1').prepend(el('option', {
+  value: '',
+  selected: ''
+}, 'Fine'));
+$('f0').value = $('f1').value = '';
+$('ft').append(el('option', {
+  value: ''
+}, 'Tutti'), ...T.map((t, i) => el('option', {
+  value: i
+}, t)));
+$('fp').append(el('option', {
+  value: ''
+}, 'Tutte'), ...P.map((p, i) => i).filter(i => R.some(r => A[r[0]][6] === i)).map(i => el('option', {
+  value: i
+}, P[i])));
+// un'attrazione è visibile se rispetta i filtri tipo di visita e provincia
+const okA = a => ($('ft').value === '' || A[a][1] === +$('ft').value) && ($('fp').value === '' || A[a][6] === +$(
+  'fp').value);
+
+function attOpt() {
+  const t = $('ft').value,
+    v = $('fa').value;
+  $('fa').replaceChildren(el('option', {
+    value: ''
+  }, 'Tutte'), ...T.map((n, i) => i).filter(i => t === '' || +t === i).map(i => el('optgroup', {
+    label: T[i]
+  }, ...A.map((a, j) => j).filter(j => A[j][1] === i && nR[j] && okA(j)).sort((a, b) => nR[b] - nR[a]).map(j => el(
+    'option', {
+      value: j
+    }, `${A[j][0]} (${nf.format(nR[j])})`)))).filter(g => g.children.length));
+  $('fa').value = v;
+  if ($('fa').selectedIndex < 0) $('fa').value = ''
+}
+let cur = 'sintesi',
+  F = [],
+  V = [];
+const nTxt = n => n < FEW && n > 0 ? '*' : '';
+
+function calc() {
+  const a = +$('f0').value || 0,
+    b = +$('f1').value || 9999,
+    s = $('fs').value,
+    x = $('fa').value,
+    per = $('f0').value || $('f1').value || s !== '';
+  const base = R.filter(r => okA(r[0]) && (x === '' || r[0] === +x));
+  F = base.filter(r => !per || (r[1] && r[1] >= a && r[1] <= b && (s === '' || sea(r[2]) === +s)));
+  V = F.filter(r => r[1] >= Y0 && r[1] <= Y1);
+  const sm = base.filter(r => !r[1]).length,
+    fu = F.filter(r => r[1] && (r[1] < Y0 || r[1] > Y1)).length;
+  $('stato').textContent = cur === 'collegamenti' ? 'In questa scheda il periodo si sceglie sopra la mappa.' :
+    `${nf.format(F.length)} visite recensite su ${nf.format(R.length)}.` + (per && sm ?
+      ` Escluse ${nf.format(sm)} senza mese di visita.` : '') + (F.length && F.length < FEW ?
+      ' Campione piccolo: leggi le percentuali con cautela.' : '');
+  document.querySelectorAll('.esc').forEach(e => e.textContent =
+    `Basato su ${nf.format(V.length)} visite recensite; escluse ${nf.format(sm)} senza mese di visita e ${nf.format(fu)} fuori periodo.`
+    )
+}
+const mean = r => r.reduce((s, x) => s + x[3], 0) / r.length,
+  alti = r => pc(r.filter(x => x[3] >= 4).length, r.length);
+const TOT = [f(mean(R), 2), alti(R)];
+
+function draw() {
+  const n = F.length,
+    byA = cnt(F, r => r[0], A.length),
+    byT = T.map(() => []);
+  for (const r of F) byT[A[r[0]][1]].push(r);
+  const tt = T.map((_, i) => i).filter(i => byT[i].length).sort((a, b) => byT[b].length - byT[a].length);
+  // numeri chiave e attrazioni
+  put('kp', ...[
+    ['Visite recensite', nf.format(n), nf.format(R.length)],
+    ['Attrazioni recensite', nf.format(byA.filter(Boolean).length), nf.format(nR.filter(Boolean).length)],
+    ['Voto medio', n ? f(mean(F), 2) : '–', TOT[0]],
+    ['Recensioni con 4 o 5 stelle', alti(F), TOT[1]]
+  ].map(([a, b, c]) => el('div', {
+    class: 'k'
+  }, el('span', {
+    class: 'm'
+  }, a), el('b', {}, b), n < R.length ? el('small', {}, 'Senza filtri: ' + c) : null)));
+  const tp = byA.map((v, i) => [v, i]).filter(x => x[0]).sort((a, b) => b[0] - a[0]);
+  put('top', ...(n ? bars(tp.slice(0, 12).map(([v, i]) => ({
+    l: A[i][0],
+    v,
+    t: nf.format(v),
+    tip: `${nf.format(v)} visite recensite\n${A[i][0]}\n${T[A[i][1]]}\n${pc(v,n)} della selezione`
+  }))) : [vuoto()]));
+  const sx = $('fa').value;
+  put('att', table(['Attrazione', 'Tipo di visita', 'Provincia', 'Visite recensite', 'Voto TripAdvisor', 'Recensioni dichiarate',
+    'Raccolte nei file'
+  ], A.map((a, i) => i).filter(i => okA(i) && (sx === '' || i === +sx)).sort((a, b) =>
+    byA[b] - byA[a]).map(i => [A[i][0], T[A[i][1]], P[A[i][6]], nf.format(byA[i]), A[i][3] == null ? '–' : f(A[i][3]), A[i][
+    4] == null ? '–' : nf.format(A[i][4]), nf.format(A[i][5])
+  ]), 't', 3));
+  // tipi di visita
+  put('tq', ...(n ? bars(tt.map(i => ({
+    l: T[i],
+    v: byT[i].length,
+    t: pc(byT[i].length, n),
+    tip: `${pc(byT[i].length,n)} delle visite recensite\n${T[i]}\n${nf.format(byT[i].length)} recensioni`
+  }))) : [vuoto()]));
+  put('tq0', ...(n ? bars(tt.map(i => ({
+    l: T[i],
+    v: byT[i].length,
+    t: pc(byT[i].length, n),
+    tip: `${pc(byT[i].length,n)} delle visite recensite\n${T[i]}\n${nf.format(byT[i].length)} recensioni`
+  }))) : [vuoto()]));
+  put('tv', n ? table(['Tipo', 'Recensioni', 'Voto medio', '4 o 5 stelle'], tt.map(i => [T[i], nf.format(byT[
+    i].length) + nTxt(byT[i].length), f(mean(byT[i]), 2), alti(byT[i])])) : vuoto(), el(
+    'p', {
+      class: 'm'
+    }, '* meno di 30 recensioni'));
+  // profilo dei visitatori
+  const heatT = (id, k, labs, skip, extra) => {
+    const tot = byT.map(q => {
+        const c = cnt(q, r => r[k], labs.length);
+        return [c, q.length - (skip != null ? c[skip] : 0)]
+      }),
+      ix = labs.map((_, i) => i).filter(i => i !== skip);
+    const mx = Math.max(...tt.flatMap(i => tot[i][1] >= FEW ? ix.map(j => tot[i][0][j] / tot[i][1]) : [0]), .01);
+    put(id, n ? table(['Tipo di visita', ...ix.map(j => labs[j]), 'Base', ...(extra ? ['Non indicato'] : [])], tt.map(
+      i => {
+        const [c, m] = tot[i];
+        return [T[i], ...ix.map(j => cell(m ? c[j] / m : 0, mx,
+          `${pc(c[j],m)} ${labs[j]}\n${T[i]}\n${nf.format(c[j])} recensioni su ${nf.format(m)}`, pc(c[j],
+            m, 0))), nf.format(m) + nTxt(m), ...(extra ? [pc(c[skip], byT[i].length, 0)] : [])]
+      }), 'h') : vuoto())
+  };
+  heatT('pv', 4, TV, 0, true);
+  heatT('pl', 5, LN, null, false);
+  const byP = cnt(F, r => A[r[0]][6], P.length);
+  put('pq', ...(n ? bars(P.map((p, i) => i).filter(i => byP[i]).sort((a, b) => byP[b] - byP[a]).map(i => ({
+    l: P[i],
+    v: byP[i],
+    t: pc(byP[i], n),
+    tip: `${pc(byP[i],n)} delle visite recensite\n${P[i]}\n${nf.format(byP[i])} recensioni`
+  }))) : [vuoto()]));
+  // andamento annuale
+  const ys = [];
+  for (let y = Math.max(Y0, +$('f0').value || 0); y <= Math.min(Y1, +$('f1').value || 9999); y++) ys.push(y);
+  const cy = ys.map(() => 0),
+    ty = T.map(() => ys.map(() => 0)),
+    my = ys.map(() => Array(12).fill(0)),
+    tm = T.map(() => Array(12).fill(0)),
+    pm = P.map(() => Array(12).fill(0)),
+    mm = Array(12).fill(0);
+  for (const r of V) {
+    const i = r[1] - ys[0],
+      t = A[r[0]][1],
+      m = r[2] - 1;
+    cy[i]++;
+    ty[t][i]++;
+    my[i][m]++;
+    tm[t][m]++;
+    pm[A[r[0]][6]][m]++;
+    mm[m]++
+  }
+  const vv = cy.map((v, i) => i && cy[i - 1] ? (v >= cy[i - 1] ? '+' : '−') + f(Math.abs(v / cy[i - 1] - 1) * 100, 0) +
+      '%' : '–'),
+    cov = ys.map((y, i) => i).filter(i => ys[i] === 2020 || ys[i] === 2021),
+    N = V.length,
+    vt = tt.filter(i => ty[i].some(Boolean));
+  columns('an', ys, cy, {
+    h: 290,
+    aria: 'Visite recensite per anno',
+    band: cov,
+    sub: vv,
+    ax: v => nf.format(v),
+    lb: v => nf.format(v),
+    sh: 2,
+    tip: i => `${nf.format(cy[i])} visite recensite\n${ys[i]}\nVariazione: ${vv[i]}`
+  });
+  columns('an0', ys, cy, {
+    h: 210,
+    aria: 'Visite recensite per anno',
+    band: cov,
+    ax: v => nf.format(v),
+    lb: v => nf.format(v),
+    sh: 2,
+    tip: i => `${nf.format(cy[i])} visite recensite\n${ys[i]}\nVariazione: ${vv[i]}`
+  });
+  columns('ms0', MM, mm.map(v => N ? 100 * v / N : 0), {
+    h: 200,
+    aria: 'Quota per mese',
+    ax: v => f(v, v % 1 ? 1 : 0) + '%',
+    lb: v => f(v, 0) + '%',
+    sh: 0,
+    sl: 1,
+    tip: i => `${pc(mm[i],N)} delle visite recensite\n${MM[i]}\n${nf.format(mm[i])} recensioni`
+  });
+  keep('anT', ['Anno', 'Visite recensite', 'Variazione'], ys.map((y, i) => [y, nf.format(cy[i]), vv[i]]));
+  $('sm').replaceChildren();
+  if (!N || ys.length < 2) put('sm', el('p', {
+    class: 'vz'
+  }, N ? 'Seleziona almeno due anni per vedere l’andamento.' : 'Nessun dato con questi filtri.'));
+  else
+    for (const i of vt) {
+      const h = el('div'),
+        q = el('div', {}, el('h4', {}, T[i] + nTxt(ty[i].reduce((a, b) => a + b))), h);
+      $('sm').append(q);
+      lines(h, ys, [{
+        v: ty[i],
+        c: 'var(--c1)'
+      }], {
+        h: 120,
+        two: true,
+        few: true,
+        band: cov.length ? cov : null,
+        aria: 'Andamento ' + T[i],
+        ax: v => nf.format(v),
+        tip: j => `${nf.format(ty[i][j])} visite recensite\n${T[i]}, ${ys[j]}\n${pc(ty[i][j],cy[j])} dell'anno`
+      })
+    }
+  keep('smT', ['Tipo di visita', ...ys], vt.map(i => [T[i], ...ty[i].map(v => nf.format(v))]));
+  // stagionalità
+  columns('ms', MM, mm.map(v => N ? 100 * v / N : 0), {
+    aria: 'Quota per mese',
+    ax: v => f(v, v % 1 ? 1 : 0) + '%',
+    lb: v => f(v, 0) + '%',
+    sh: 0,
+    sl: 1,
+    tip: i => `${pc(mm[i],N)} delle visite recensite\n${MM[i]}\n${nf.format(mm[i])} recensioni`
+  });
+  keep('msT', ['Mese', 'Visite recensite', 'Quota'], MM.map((m, i) => [m, nf.format(mm[i]), pc(mm[i], N)]));
+  const ss = [0, 0, 0, 0];
+  mm.forEach((v, i) => ss[sea(i + 1)] += v);
+  put('st', ...(N ? bars(SN.map((s, i) => ({
+    l: s,
+    v: ss[i],
+    t: pc(ss[i], N),
+    tip: `${pc(ss[i],N)} delle visite recensite\n${s}\n${nf.format(ss[i])} recensioni`
+  }))) : [vuoto()]));
+  const hrow = (rows, lab, id, h0) => {
+    const s = rows.map(r => r.reduce((a, b) => a + b, 0)),
+      mx = Math.max(...rows.flatMap((r, i) => s[i] >= FEW ? r.map(v => v / s[i]) : [0]), .01);
+    put(id, N ? table([h0, ...MM, 'Totale'], rows.map((r, i) => [lab[i], ...r.map((v, m) => cell(s[i] ? v / s[i] : 0,
+      mx, `${pc(v,s[i])}\n${lab[i]}, ${MM[m]}\n${nf.format(v)} visite recensite`, s[i] ? f(100 * v / s[i],
+        0) : '–')), nf.format(s[i]) + nTxt(s[i])]), 'h') : vuoto(), el('p', {
+      class: 'm'
+    }, 'Valori in percentuale. * meno di 30 recensioni'))
+  };
+  hrow(my, ys, 'hm', 'Anno');
+  hrow(vt.map(i => tm[i]), vt.map(i => T[i]), 'ht', 'Tipo di visita');
+  const vp = P.map((p, i) => i).filter(i => pm[i].some(Boolean));
+  hrow(vp.map(i => pm[i]), vp.map(i => P[i]), 'hp', 'Provincia');
+  // confronto tra i tre periodi
+  const pp = PE.map(([l, a, b, c]) => {
+    const q = V.filter(r => r[1] >= a && r[1] <= b);
+    return {
+      l,
+      c,
+      n: q.length,
+      t: cnt(q, r => A[r[0]][1], T.length),
+      p: cnt(q, r => A[r[0]][6], P.length),
+      m: cnt(q, r => r[2] - 1, 12)
+    }
+  });
+  document.querySelectorAll('.pe').forEach(e => e.replaceChildren(...pp.map(p => el('span', {
+    style: '--k:' + p.c
+  }, `${p.l} (${nf.format(p.n)}${nTxt(p.n)})`))));
+  const tre = (id, voci, nomi, campo, titolo) => {
+    const mx = Math.max(...pp.flatMap(p => p.n ? p[campo].map(v => v / p.n) : [0]), 1e-9);
+    put(id, ...(N ? voci.map(i => el('div', {
+      class: 'br',
+      'data-tip': `${nomi[i]}\n` + pp.map(p => `${p.l}: ${pc(p[campo][i],p.n)} (${nf.format(p[campo][i])})`)
+        .join('\n')
+    }, el('span', {}, nomi[i]), el('div', {
+      class: 'gb'
+    }, ...pp.map(p => el('div', {
+      class: 'tr'
+    }, el('i', {
+      style: `background:${p.c};width:calc((100% - 60px)*${p.n?p[campo][i]/p.n/mx:0})`
+    }), el('span', {}, pc(p[campo][i], p.n))))))) : [vuoto()]));
+    keep(id + 'T', [titolo, ...pp.map(p => p.l)], voci.map(i => [nomi[i], ...pp.map(p =>
+      `${pc(p[campo][i],p.n)} (${nf.format(p[campo][i])})`)]))
+  };
+  tre('et', vt, T, 't', 'Tipo di visita');
+  tre('ep', vp, P, 'p', 'Provincia');
+  lines($('em'), MM, pp.map(p => ({
+    c: p.c,
+    v: p.n ? p.m.map(v => 100 * v / p.n) : null
+  })), {
+    h: 270,
+    aria: 'Quota per mese nei tre periodi',
+    ax: v => f(v, v % 1 ? 1 : 0) + '%',
+    tip: i => `${MM[i]}\n` + pp.map(p => `${p.l}: ${pc(p.m[i],p.n)} (${nf.format(p.m[i])})`).join('\n')
+  });
+  keep('emT', ['Mese', ...pp.map(p => p.l)], MM.map((m, i) => [m, ...pp.map(p =>
+    `${pc(p.m[i],p.n)} (${nf.format(p.m[i])})`)]));
+  const my2 = Math.max(...vt.flatMap(i => ty[i].map((v, j) => cy[j] >= FEW ? v / cy[j] : 0)), .01);
+  put('ey', N ? table(['Tipo di visita', ...ys], vt.map(i => [T[i], ...ty[i].map((v, j) => cell(cy[j] ? v / cy[j] : 0,
+    my2, `${pc(v,cy[j])}\n${T[i]}, ${ys[j]}\n${nf.format(v)} visite recensite su ${nf.format(cy[j])}`, cy[
+    j] ? f(100 * v / cy[j], 0) : '–'))]), 'h') : vuoto(), el('p', {
+    class: 'm'
+  }, 'Valori in percentuale.'));
+}
+const go = () => {
+  for (const i of ['f0', 'f1', 'fs', 'ft', 'fp', 'fa']) $(i).classList.toggle('on', $(i).value !== '');
+  const k = ['f0', 'f1', 'fs', 'ft', 'fp', 'fa'].filter(i => $(i).value !== '').length;
+  $('fb').textContent = k ? `Filtri (${k} attivi)` : 'Filtri';
+  calc();
+  draw();
+  if (cur === 'collegamenti') gDraw()
+};
+const TABS = [...document.querySelectorAll('[role=tab]')],
+  ids = TABS.map(b => b.id.slice(2));
+
+function show(id, foc) {
+  if (!ids.includes(id)) id = 'sintesi';
+  const ch = cur !== id;
+  cur = id;
+  if (id !== 'collegamenti' && timer) stop();
+  TABS.forEach(b => {
+    const on = b.id === 't-' + id;
+    b.setAttribute('aria-selected', on);
+    b.tabIndex = on ? 0 : -1;
+    $('p-' + b.id.slice(2)).hidden = !on;
+    if (on) {
+      const l = b.parentNode;
+      l.scrollLeft = b.offsetLeft - l.offsetLeft - (l.clientWidth - b.offsetWidth) / 2;
+      if (foc) b.focus()
+    }
+  });
+  const g = id === 'collegamenti';
+  for (const i of ['f0', 'f1', 'fs']) $(i).disabled = g;
+  $('ff').hidden = id === 'dati';
+  $('fb').hidden = id === 'dati';
+  if (g) gInit();
+  go();
+  if (g) gMini();
+  document.title = TABS[ids.indexOf(id)].textContent + ' | Friuli-Venezia Giulia: cosa si visita, quando e come cambia';
+  if (ch) {
+    const y = $('bar').getBoundingClientRect().top + scrollY,
+      h = document.querySelector('header').offsetHeight;
+    if (scrollY > h) scrollTo(0, h)
+  }
+}
+const nav = (id, foc) => {
+  show(id, foc);
+  try {
+    history.replaceState(null, '', '#' + id)
+  } catch {}
+};
+TABS.forEach((b, i) => {
+  b.onclick = () => nav(ids[i]);
+  b.onkeydown = e => {
+    const n = TABS.length,
+      j = {
+        ArrowRight: (i + 1) % n,
+        ArrowLeft: (i + n - 1) % n,
+        Home: 0,
+        End: n - 1
+      } [e.key];
+    if (j != null) {
+      e.preventDefault();
+      nav(ids[j], true)
+    }
+  }
+});
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-tab]');
+  if (a) {
+    e.preventDefault();
+    nav(a.dataset.tab, true)
+  }
+});
+addEventListener('hashchange', () => {
+  const h = location.hash.slice(1);
+  if (ids.includes(h)) show(h)
+});
+$('fb').onclick = () => {
+  const o = $('ff').classList.toggle('open');
+  $('fb').setAttribute('aria-expanded', o)
+};
+$('f0').onchange = () => {
+  if ($('f1').value && +$('f0').value > +$('f1').value) $('f1').value = $('f0').value;
+  go()
+};
+$('f1').onchange = () => {
+  if ($('f1').value && +$('f0').value > +$('f1').value) $('f0').value = $('f1').value;
+  go()
+};
+$('fs').onchange = go;
+$('fa').onchange = () => {
+  gsel = -1;
+  go()
+};
+$('ft').onchange = $('fp').onchange = () => {
+  gsel = -1;
+  attOpt();
+  go()
+};
+$('fr').onclick = () => {
+  for (const i of ['f0', 'f1', 'fs', 'ft', 'fp', 'fa']) $(i).value = '';
+  gsel = -1;
+  attOpt();
+  go()
+};
+$('hA').textContent = nf.format(nR.filter(Boolean).length);
+{
+  const g = new Map();
+  A.forEach((a, i) => {
+    const k = (a[2] || '(nessuna)') + '|' + a[1];
+    if (!g.has(k)) g.set(k, [a[2] || '(nessuna)', a[1],
+      [], 0
+    ]);
+    const x = g.get(k);
+    x[2].push(i);
+    x[3] += nR[i]
+  });
+  put('map', table(['Categoria TripAdvisor', 'Tipo assegnato', 'Attrazioni più recensite', 'Recensioni'], [...g.values()].sort((
+    a, b) => b[3] - a[3]).map(x => [x[0], T[x[1]], x[2].sort((a, b) => nR[b] - nR[a]).slice(0, 5).map(i => A[i][0]).join(
+    '; ') + (x[2].length > 5 ?
+    ` e altre ${nf.format(x[2].length-5)}` : ''), nf.format(x[3])
+  ]), 't', 3))
+}
+// mappa dei collegamenti
+const G = D.G,
+  NG = G.n.length,
+  GRP = [
+    ['Città e cultura', [0, 1, 7, 10, 11], 'var(--c1)'],
+    ['Natura, mare e tempo libero', [2, 3, 4, 6, 8], 'var(--c3)'],
+    ['Gusto e shopping', [5, 9], 'var(--c2)'],
+    ['Altro', [12], 'var(--mut)']
+  ],
+  gcol = i => GRP.find(g => g[1].includes(A[G.n[i]][1]))[2],
+  gn = i => A[G.n[i]][0],
+  sh = (s, n = 25) => s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s;
+let gfr = 4 + (2016 - 2012),
+  gsel = -1,
+  zoom = 1,
+  pan = [0, 0],
+  timer = null;
+const NE = {},
+  EE = new Map();
+$('gf').append(el('option', {
+  value: ''
+}, '–'), ...[0, 1, 2, 3].map(i => el('option', {
+  value: i
+}, G.f[i][0])));
+const ULT = G.f.length - 1,
+  GCOL = ['var(--c1)', 'var(--c2)', 'var(--c3)', 'var(--c4)'],
+  byG = () => $('gc').value === 'g',
+  ncol = i => byG() ? (GCOL[G.g[i]] || 'var(--mut)') : gcol(i),
+  gname = i => 'Provincia: ' + P[G.g[i]];
+const gleg = () => put('gl', ...(byG() ? P.slice(0, 4).map((n, j) => [n, GCOL[j]]) : GRP.map(g => [g[0], g[2]])).map(g =>
+  el('span', {
+    style: '--k:' + g[1]
+  }, g[0])));
+gleg();
+$('gc').onchange = () => {
+  gleg();
+  for (let i = 0; i < NG; i++) NE[i][1].setAttribute('fill', ncol(i));
+  gDraw();
+  gMini()
+};
+
+function gGroups() {
+  put('gg', ...P.slice(0, 4).map((n, j) => {
+    const m = G.g.map((x, i) => x === j ? i : -1).filter(i => i >= 0).sort((a, b) => G.v[b][0] - G.v[a][0]);
+    return el('div', {}, el('h4', {
+      class: 'lg',
+      style: 'margin:0 0 6px'
+    }, el('span', {
+      style: '--k:' + GCOL[j]
+    }, `${n} (${m.length} sulla mappa)`)), el('p', {
+      style: 'margin:0'
+    }, ...m.slice(0, 8).flatMap((i, k) => [k ? ', ' : '', el('button', {
+      type: 'button',
+      class: 'lk',
+      onclick: () => {
+        gsel = i;
+        gDraw();
+        $('gm').scrollIntoView({
+          block: 'center'
+        })
+      }
+    }, gn(i))])))
+  }));
+  put('gu', table(['Periodo', 'Visitatori con più attrazioni', 'Una sola provincia', 'Due province',
+    'Tre o quattro'
+  ], G.gu.map((c, k) => {
+    const s = c.reduce((a, b) => a + b, 0);
+    return [G.f[k][0], nf.format(s), ...c.map(v => pc(v, s))]
+  }), 't', 1))
+}
+const top_ = (fr, k) => {
+  const e = G.e.filter(x => x[2][fr] > (k ? 1 : 0)).sort((a, b) => b[2][fr] - a[2][fr]);
+  return k ? e.slice(0, k) : e
+};
+
+function geo(W, H) {
+  const m = W > 500 ? 46 : 20;
+  return i => [m + G.p[i][0] * (W - 2 * m), 24 + G.p[i][1] * (H - 48)]
+}
+
+function labels(ids, xy, rr, W, H, max) {
+  const out = [],
+    box = ids.slice(0, 40).filter(i => rr(i) > 4.5).map(i => {
+      const [x, y] = xy(i), q = rr(i) * .8;
+      return [x - q, y - q, x + q, y + q, i]
+    });
+  for (const i of ids) {
+    if (out.length >= max) break;
+    const t = sh(gn(i)),
+      w = t.length * 6.3,
+      [x, y] = xy(i);
+    for (const [lx, ly, an] of [
+        [x, y - rr(i) - 5, 'middle'],
+        [x, y + rr(i) + 13, 'middle'],
+        [x + rr(i) + 5, y + 4, 'start'],
+        [x - rr(i) - 5, y + 4, 'end']
+      ]) {
+      const x0 = an === 'middle' ? lx - w / 2 : an === 'start' ? lx : lx - w,
+        b = [x0, ly - 11, x0 + w, ly + 3];
+      if (b[0] < 2 || b[2] > W - 2 || b[1] < 2 || b[3] > H - 2 || box.some(c => c[4] !== i && b[0] < c[2] + 3 && b[2] +
+          3 > c[0] && b[1] < c[3] && b[3] > c[1])) continue;
+      box.push(b);
+      out.push([t, lx, ly, an]);
+      break
+    }
+  }
+  return out
+}
+
+function radius(fr, s = 1) {
+  const mx = Math.max(...G.v.map(v => v[fr]));
+  return i => s * (3 + 17 * Math.sqrt(G.v[i][fr] / mx))
+}
+let gw = 0;
+
+function gInit() {
+  const W = Math.max($('gm').clientWidth, 280),
+    H = W > 600 ? 600 : 440;
+  gw = W;
+  for (const k in NE) delete NE[k];
+  EE.clear();
+  const s = sv('svg', {
+      viewBox: `0 0 ${W} ${H}`,
+      height: H,
+      role: 'group',
+      'aria-label': 'Mappa dei collegamenti tra attrazioni'
+    }),
+    z = sv('g', {
+      id: 'gz'
+    }),
+    e = sv('g', {
+      id: 'ge'
+    }),
+    n = sv('g', {}),
+    l = sv('g', {
+      id: 'gL'
+    });
+  z.append(e, n, l);
+  s.append(z);
+  const xy = geo(W, H);
+  for (let i = NG - 1; i >= 0; i--) {
+    const [x, y] = xy(i), g = sv('g', {
+      class: 'nd',
+      'data-i': i
+    }), h = sv('circle', {
+      cx: x,
+      cy: y,
+      r: 12,
+      fill: 'transparent'
+    }), c = sv('circle', {
+      cx: x,
+      cy: y,
+      r: 0,
+      fill: ncol(i),
+      stroke: 'var(--s)',
+      'stroke-width': 1.5
+    });
+    g.append(h, c);
+    n.append(g);
+    NE[i] = [g, c, h]
+  }
+  let d = null,
+    mv = false;
+  s.addEventListener('pointerdown', ev => {
+    d = [ev.clientX, ev.clientY, ...pan];
+    mv = false
+  });
+  s.addEventListener('pointermove', ev => {
+    if (!d || zoom === 1) return;
+    const dx = ev.clientX - d[0],
+      dy = ev.clientY - d[1];
+    if (Math.abs(dx) + Math.abs(dy) > 4) {
+      mv = true;
+      pan = [d[2] + dx, d[3] + dy];
+      gz(W, H)
+    }
+  });
+  addEventListener('pointerup', () => d = null);
+  s.addEventListener('click', ev => {
+    if (mv) return;
+    const g = ev.target.closest('.nd');
+    gsel = g && +g.dataset.i !== gsel ? +g.dataset.i : -1;
+    gDraw()
+  });
+  put('gm', s);
+  gz(W, H)
+}
+
+function gz(W, H) {
+  const a = W * (zoom - 1) / 2,
+    b = H * (zoom - 1) / 2;
+  pan = [Math.max(-a, Math.min(a, pan[0])), Math.max(-b, Math.min(b, pan[1]))];
+  $('gz').setAttribute('transform', `translate(${pan[0]-a},${pan[1]-b}) scale(${zoom})`)
+}
+
+function gDraw() {
+  const W = $('gm').firstChild.viewBox.baseVal.width,
+    H = $('gm').firstChild.viewBox.baseVal.height,
+    xy = geo(W, H),
+    fr = gfr,
+    rr = radius(fr, W > 600 ? 1 : .7),
+    k = +$('gk').value,
+    fa = $('fa').value;
+  let sel = gsel;
+  if (sel < 0 && fa !== '') sel = G.n.indexOf(+fa);
+  let E = top_(fr, k);
+  if (sel >= 0) E = G.e.filter(e => e[2][fr] && (e[0] === sel || e[1] === sel)).sort((a, b) => b[2][fr] - a[2][fr]);
+  const mx = Math.max(1, ...G.e.map(e => e[2][fr])),
+    on = new Set(E.flatMap(e => [e[0], e[1]]));
+  if (sel >= 0) on.add(sel);
+  const okT = i => sel >= 0 || okA(G.n[i]);
+  const kk = new Set();
+  for (const e of E) {
+    const id = e[0] + '-' + e[1];
+    kk.add(id);
+    let q = EE.get(id);
+    if (!q) {
+      const [a, b] = xy(e[0]), [c, d] = xy(e[1]);
+      q = sv('line', {
+        class: 'ed',
+        x1: a,
+        y1: b,
+        x2: c,
+        y2: d,
+        stroke: 'var(--ink2)',
+        'stroke-linecap': 'round',
+        'stroke-width': 0,
+        opacity: 0
+      });
+      $('ge').append(q);
+      EE.set(id, q);
+      q.getBoundingClientRect()
+    }
+    const w = e[2][fr] / mx;
+    q.setAttribute('data-tip', `${nf.format(e[2][fr])} visitatori in comune\n${gn(e[0])}\n${gn(e[1])}\n${G.f[fr][0]}`);
+    q.style.strokeWidth = .8 + 7 * w;
+    q.style.opacity = okT(e[0]) || okT(e[1]) ? .22 + .4 * w : .05;
+    q.style.pointerEvents = 'auto'
+  }
+  for (const [id, q] of EE)
+    if (!kk.has(id)) {
+      q.style.opacity = 0;
+      q.style.strokeWidth = 0;
+      q.style.pointerEvents = 'none'
+    }
+  for (let i = 0; i < NG; i++) {
+    const [g, c, h] = NE[i], v = G.v[i][fr], o = !v ? 0 : !okT(i) ? .12 : on.has(i) ? 1 : sel >= 0 ? .12 : .35;
+    c.setAttribute('r', v ? rr(i) : 0);
+    c.style.r = v ? rr(i) + 'px' : '0px';
+    h.setAttribute('r', v ? Math.max(12, rr(i)) : 0);
+    c.style.opacity = o;
+    c.setAttribute('stroke', i === sel ? 'var(--ink)' : 'var(--s)');
+    g.style.pointerEvents = v ? 'auto' : 'none';
+    g.setAttribute('data-tip',
+      `${gn(i)}\n${T[A[G.n[i]][1]]}\n${gname(i)}\n${nf.format(v)} visitatori, ${nf.format(G.m[i][fr])} anche in altre attrazioni` +
+      (G.r[i][fr] ? `\n${G.r[i][fr]}ª per centralità nella rete` : '\nNessun collegamento'))
+  }
+  const vm = Math.max(...G.v.map(v => v[fr]));
+  const cand = [...Array(NG).keys()].filter(i => okT(i) && (on.has(i) || sel < 0 && G.v[i][fr] > .08 * vm)),
+    sc = i => (i === sel ? 1e9 : 0) + (sel >= 0 ? (E.find(e => e.includes(i))?.[2][fr] || 0) * 1e3 : 0) + G.v[i][fr];
+  cand.sort((a, b) => sc(b) - sc(a));
+  $('gL').replaceChildren(...labels(cand, xy, rr, W, H, W > 600 ? 24 : 9).map(([t, x, y, a]) => sv('text', {
+    x,
+    y,
+    'text-anchor': a,
+    class: 'nl'
+  }, t)));
+  const [l, u, m] = G.f[fr];
+  $('gt').textContent = l;
+  $('gs').textContent =
+    `${nf.format(u)} visitatori, di cui ${nf.format(m)} (${pc(m,u)}) hanno recensito almeno due attrazioni.` + (m < FEW ?
+      ' Pochi casi: i collegamenti sono solo indicativi.' : '');
+  const go2 = i => el('button', {
+      type: 'button',
+      class: 'lk',
+      onclick: () => {
+        gsel = i;
+        gDraw()
+      }
+    }, gn(i)),
+    R1 = E.slice(0, 10);
+  put('gd', el('h3', {}, sel >= 0 ? gn(sel) : 'Collegamenti più forti'), sel >= 0 ? el('p', {
+        class: 'm'
+      },
+      `${nf.format(G.v[sel][fr])} visitatori, ${nf.format(G.m[sel][fr])} anche in altre attrazioni. ${gname(sel)}. `,
+      el('button', {
+        type: 'button',
+        class: 'lk',
+        onclick: () => {
+          gsel = -1;
+          if ($('fa').value !== '') {
+            $('fa').value = '';
+            go()
+          } else gDraw()
+        }
+      }, 'Mostra tutta la rete')) : '',
+    R1.length ? el('div', {
+      class: 'tw'
+    }, el('table', {
+      class: 't'
+    }, el('thead', {}, el('tr', {}, el('th', {
+      class: 'l',
+      scope: 'col'
+    }, sel >= 0 ? 'Collegata a' : 'Attrazioni'), el('th', {
+      scope: 'col'
+    }, 'In comune'))), el('tbody', {}, ...R1.map(e => el('tr', {}, el('td', {
+      class: 'l'
+    }, ...(sel >= 0 ? [go2(e[0] === sel ? e[1] : e[0])] : [go2(e[0]), ' e ', go2(e[1])])), el('td', {}, nf
+      .format(e[2][fr]))))))) : el('p', {
+      class: 'vz'
+    }, 'Nessun collegamento in questo periodo.'));
+  if (fr > 3) {
+    $('gy').value = 2012 + fr - 4;
+    $('gf').value = ''
+  } else $('gf').value = fr;
+  $('gy').setAttribute('aria-valuetext', G.f[fr][0])
+}
+
+function gMini() {
+  gGroups();
+  $('g3').replaceChildren();
+  for (const fr of [1, 2, 3]) {
+    const h = el('div'),
+      [l, u, m] = G.f[fr];
+    $('g3').append(el('div', {}, el('h4', {}, l), el('p', {
+      class: 'm'
+    }, `${nf.format(m)} visitatori con almeno due attrazioni`), h));
+    const W = Math.max(h.clientWidth, 220),
+      H = 300,
+      xy = geo(W, H),
+      rr = radius(fr, .6),
+      E = top_(fr, 60),
+      mx = Math.max(1, ...E.map(e => e[2][fr])),
+      on = new Set(E.flatMap(e => [e[0], e[1]])),
+      s = sv('svg', {
+        viewBox: `0 0 ${W} ${H}`,
+        height: H,
+        role: 'img',
+        'aria-label': 'Rete ' + l
+      });
+    for (const e of E) {
+      const [a, b] = xy(e[0]), [c, d] = xy(e[1]), w = e[2][fr] / mx;
+      s.append(sv('line', {
+        x1: a,
+        y1: b,
+        x2: c,
+        y2: d,
+        stroke: 'var(--ink2)',
+        'stroke-width': .6 + 4.5 * w,
+        opacity: .22 + .4 * w,
+        'data-tip': `${nf.format(e[2][fr])} visitatori in comune\n${gn(e[0])}\n${gn(e[1])}`
+      }))
+    }
+    const id = [...Array(NG).keys()].filter(i => G.v[i][fr]).sort((a, b) => G.v[b][fr] - G.v[a][fr]);
+    for (const i of [...id].reverse()) {
+      const [x, y] = xy(i);
+      s.append(sv('circle', {
+        cx: x,
+        cy: y,
+        r: rr(i),
+        fill: ncol(i),
+        stroke: 'var(--s)',
+        'stroke-width': 1,
+        opacity: on.has(i) ? 1 : .3,
+        'data-tip': `${gn(i)}\n${nf.format(G.v[i][fr])} visitatori, ${nf.format(G.m[i][fr])} anche in altre attrazioni`
+      }))
+    }
+    for (const [t, x, y, a] of labels(id, xy, rr, W, H, 6)) s.append(sv('text', {
+      x,
+      y,
+      'text-anchor': a,
+      class: 'nl'
+    }, t));
+    h.append(s)
+  }
+  const ys = G.f.slice(4),
+    q = ys.map(f => 100 * f[2] / f[1]);
+  columns('gq', ys.map(f => f[0]), q, {
+    aria: 'Quota di visitatori con almeno due attrazioni',
+    ax: v => f(v, 0) + '%',
+    lb: v => f(v, 0) + '%',
+    sh: 2,
+    tip: i => `${f(q[i])}% dei visitatori\n${ys[i][0]}\n${nf.format(ys[i][2])} su ${nf.format(ys[i][1])}`
+  });
+  keep('gqT', ['Anno', 'Visitatori', 'Con almeno due attrazioni', 'Quota'], ys.map((y, i) => [y[0], nf.format(y[1]), nf
+    .format(y[2]), f(q[i]) + '%'
+  ]));
+  const H = [...Array(NG).keys()].sort((a, b) => G.m[b][0] - G.m[a][0]).slice(0, 14),
+    mx = Math.max(...H.flatMap(i => ys.map((y, j) => G.m[i][j + 4] / y[2])));
+  put('gh', table(['Attrazione', ...ys.map(y => y[0] + (y[2] < FEW ? '*' : ''))], H.map(i => [gn(i), ...ys.map((y, j) =>
+    cell(G.m[i][j + 4] / y[2], mx,
+      `${pc(G.m[i][j+4],y[2])}\n${gn(i)}, ${y[0]}\n${nf.format(G.m[i][j+4])} visitatori su ${nf.format(y[2])}`,
+      f(100 * G.m[i][j + 4] / y[2], 0)))]), 'h'), el('p', {
+    class: 'm'
+  }, 'Valori in percentuale. * meno di 30 visitatori con più attrazioni: valori solo indicativi.'))
+}
+const stop = () => {
+  clearInterval(timer);
+  timer = null;
+  $('gp').textContent = 'Avvia animazione'
+};
+$('gp').onclick = () => {
+  if (timer) return stop();
+  $('gp').textContent = 'Ferma animazione';
+  gfr = gfr > 3 && gfr < ULT ? gfr : 4;
+  gDraw();
+  timer = setInterval(() => {
+    if (gfr >= ULT) return stop();
+    gfr++;
+    gDraw();
+    if (gfr >= ULT) stop()
+  }, 1800)
+};
+$('gy').oninput = () => {
+  stop();
+  gfr = 4 + +$('gy').value - 2012;
+  gDraw()
+};
+$('gf').onchange = () => {
+  stop();
+  gfr = $('gf').value === '' ? 4 + +$('gy').value - 2012 : +$('gf').value;
+  gDraw()
+};
+$('gk').onchange = gDraw;
+const zo = k => {
+  zoom = Math.max(1, Math.min(4, zoom * k));
+  const b = $('gm').firstChild.viewBox.baseVal;
+  gz(b.width, b.height)
+};
+$('gi').onclick = () => zo(1.4);
+$('go').onclick = () => zo(1 / 1.4);
+attOpt();
+show(location.hash.slice(1));
+const sp = () => document.documentElement.style.setProperty('--sp', ($('bar').offsetHeight + 8) + 'px');
+sp();
+let rz, ww = innerWidth;
+addEventListener('resize', () => {
+  if (innerWidth === ww) return;
+  ww = innerWidth;
+  clearTimeout(rz);
+  rz = setTimeout(() => {
+    sp();
+    show(cur)
+  }, 150)
+});
+
+</script></body></html>

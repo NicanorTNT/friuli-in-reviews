@@ -1,0 +1,13 @@
+# Recensioni raccolte e dashboard con i dati reali: non vanno pubblicate
+dati/
+Dataset/
+*.db
+*.sqlite
+*.xlsx
+
+# Python
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv*/
