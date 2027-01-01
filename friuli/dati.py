@@ -1,15 +1,12 @@
-"""Legge i CSV raccolti, converte i campi, assegna tipo e provincia e toglie le recensioni doppie.
+"""Legge dal database le attrazioni e le loro recensioni.
 
-Struttura attesa della cartella dei dati:
-    ThingsToDo/<elenco>.csv                        attrazioni: nome, voto, recensioni, categoria, link
-    ReviewsThingsToDo/<località>/<attrazione>-<lingua>.csv     recensioni di un'attrazione in una lingua
+Il database SQLite ha due tabelle, `attrazioni` e `recensioni`. La colonna `copia` vale 1 quando la stessa
+recensione era già stata raccolta: le copie non vengono lette.
 """
 import csv
-import re
-import warnings
-from collections import Counter, defaultdict
-from dataclasses import dataclass
+import sqlite3
 from pathlib import Path
+from typing import NamedTuple
 
 # Se un'attrazione ha più categorie vince il tipo più specifico, cioè il primo di questo elenco.
 TIPI = [
@@ -17,76 +14,25 @@ TIPI = [
     "Enogastronomia e locali", "Tour e trasporti", "Eventi e cultura", "Sport e benessere",
     "Shopping", "Patrimonio storico", "Piazze e vie", "Altro",
 ]
-PROVINCE = ["Trieste", "Udine", "Pordenone", "Gorizia", "Non indicata"]
-MESI = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-# Il 2023 si ferma a luglio: confrontarlo con anni interi darebbe trend e stagioni sbagliati.
-PRIMO_ANNO, ULTIMO_ANNO = 2012, 2022
+PROVINCE = ["Trieste", "Udine", "Pordenone", "Gorizia"]
+# Prima del 2012 le recensioni sono poche. La raccolta è di luglio 2023: l'ultimo mese completo è giugno.
+PRIMO_ANNO, ULTIMO_ANNO, ULTIMO_MESE = 2012, 2023, 6
 
 
-@dataclass(frozen=True)
-class Attrazione:
-    id: int
-    nome: str
-    categoria: str
-    tipo: str
+class Attrazione(NamedTuple):
     provincia: str
-    voto: float | None
-    recensioni_dichiarate: int | None
+    tipo: str
 
 
-@dataclass(frozen=True)
-class Recensione:
+class Recensione(NamedTuple):
     attrazione: int
+    trieste: bool
+    anno: int
+    mese: int
     utente: str | None
-    testo: str
-    anno: int | None
-    mese: int | None
-    voto: int
-    viaggio: str | None
     lingua: str
-
-    @property
-    def nel_periodo(self):
-        return self.anno is not None and PRIMO_ANNO <= self.anno <= ULTIMO_ANNO
-
-
-def pulisci(valore):
-    """I campi mancanti sono salvati come 'None', 'NONE' o stringa vuota."""
-    testo = (valore or "").strip()
-    return None if testo.lower() in ("", "none") else testo
-
-
-def intero(valore):
-    """'8,739' -> 8739: i numeri sono scritti all'inglese."""
-    testo = pulisci(valore)
-    return int(testo.replace(",", "")) if testo else None
-
-
-def visita(valore):
-    """'Aug 2011 • Couples' -> (2011, 8, 'Couples'). Le parti assenti diventano None."""
-    anno = mese = viaggio = None
-    for parte in map(str.strip, (pulisci(valore) or "").split("•")):
-        data = re.fullmatch(r"([A-Z][a-z]{2}) (\d{4})", parte)
-        if data and data[1] in MESI:
-            anno, mese = int(data[2]), MESI.index(data[1]) + 1
-        elif parte:
-            viaggio = parte
-    return anno, mese, viaggio
-
-
-def codici(link):
-    """Estrae i codici di località e attrazione: '...-g187813-d602729-Reviews-...' -> (187813, 602729)."""
-    trovati = re.search(r"-g(\d+)-d(\d+)-", link)
-    return (int(trovati[1]), int(trovati[2])) if trovati else None
-
-
-def provincia_dal_link(link):
-    """I link lunghi sono troncati ('Province_of_Udi'): si accetta l'inizio se indica una sola provincia."""
-    trovata = re.search(r"Province_of_([A-Za-z]+)", link)
-    if not trovata:
-        return None
-    possibili = [p for p in PROVINCE[:4] if p.startswith(trovata[1])]
-    return possibili[0] if len(possibili) == 1 else None
+    viaggio: str | None
+    provenienza: str | None
 
 
 def leggi_config(cartella):
@@ -95,67 +41,37 @@ def leggi_config(cartella):
         tipi = {r["categoria_tripadvisor"]: r["tipo"] for r in csv.DictReader(f)}
     with open(cartella / "correzioni.csv", encoding="utf-8", newline="") as f:
         correzioni = {int(r["codice"]): r["tipo"] for r in csv.DictReader(f)}
-    sconosciuti = (set(tipi.values()) | set(correzioni.values())) - set(TIPI)
-    if sconosciuti:
+    if sconosciuti := (set(tipi.values()) | set(correzioni.values())) - set(TIPI):
         raise ValueError(f"tipi di visita non previsti: {sorted(sconosciuti)}")
     return tipi, correzioni
 
 
+def leggi_nomi(cartella):
+    """I soli luoghi che l'articolo può nominare."""
+    with open(Path(cartella) / "nomi.csv", encoding="utf-8", newline="") as f:
+        return {int(r["codice"]): r["nome"] for r in csv.DictReader(f)}
+
+
 def tipo_di_visita(categoria, tipi):
-    trovati = [tipi[c.strip()] for c in categoria.split("•") if c.strip() in tipi]
+    trovati = [tipi[c.strip()] for c in (categoria or "").split("•") if c.strip() in tipi]
     return min(trovati, key=TIPI.index) if trovati else "Altro"
 
 
-def leggi(cartella, tipi, correzioni):
-    """Restituisce attrazioni e recensioni. Le attrazioni presenti in più elenchi contano una volta."""
-    cartella = Path(cartella)
-    attrazioni = leggi_attrazioni(cartella / "ThingsToDo", tipi, correzioni)
-    recensioni = leggi_recensioni(cartella / "ReviewsThingsToDo")
-    ignote = {r.attrazione for r in recensioni} - attrazioni.keys()
-    if ignote:
-        warnings.warn(f"{len(ignote)} attrazioni recensite non sono in nessun elenco e vengono scartate", stacklevel=2)
-        recensioni = [r for r in recensioni if r.attrazione not in ignote]
+def leggi(database, tipi, correzioni):
+    """Restituisce ({id: Attrazione}, [Recensione]). Le attrazioni senza una provincia certa sono escluse."""
+    # Sola lettura: il database originale non può essere modificato per errore.
+    connessione = sqlite3.connect(f"{Path(database).resolve().as_uri()}?mode=ro&immutable=1", uri=True)
+    try:
+        attrazioni = {
+            id_: Attrazione(provincia, correzioni.get(id_) or tipo_di_visita(categoria, tipi))
+            for id_, provincia, categoria in connessione.execute("SELECT id, provincia, categoria FROM attrazioni")
+            if provincia in PROVINCE}
+        righe = connessione.execute(
+            "SELECT attrazione_id, anno_visita, mese_visita, utente, lingua, tipo_viaggio, provenienza FROM recensioni "
+            "WHERE copia = 0 AND (anno_visita BETWEEN ? AND ? OR (anno_visita = ? AND mese_visita <= ?)) ORDER BY id",
+            (PRIMO_ANNO, ULTIMO_ANNO - 1, ULTIMO_ANNO, ULTIMO_MESE))
+        recensioni = [Recensione(r[0], attrazioni[r[0]].provincia == "Trieste", *r[1:])
+                      for r in righe if r[0] in attrazioni]
+    finally:
+        connessione.close()
     return attrazioni, recensioni
-
-
-def leggi_attrazioni(cartella, tipi, correzioni):
-    righe, province = {}, defaultdict(Counter)
-    # "Attractions" è l'elenco generale: va letto per primo, gli altri aggiungono solo ciò che manca.
-    for percorso in sorted(cartella.glob("*.csv"), key=lambda p: (not p.name.startswith("Attractions"), p.name)):
-        with open(percorso, encoding="utf-8", newline="") as f:
-            for riga in csv.DictReader(f, delimiter=";"):
-                trovati = codici(riga["Link"])
-                if trovati:
-                    localita, attrazione = trovati
-                    righe.setdefault(attrazione, (localita, riga))
-                    provincia = provincia_dal_link(riga["Link"])
-                    if provincia:
-                        province[localita][provincia] += 1
-
-    attrazioni = {}
-    for id_, (localita, riga) in righe.items():
-        nota = province.get(localita)
-        categoria, voto = pulisci(riga["Category"]) or "", pulisci(riga["Stars"])
-        attrazioni[id_] = Attrazione(
-            id_, riga["Name"].strip(), categoria, correzioni.get(id_) or tipo_di_visita(categoria, tipi),
-            nota.most_common(1)[0][0] if nota else "Non indicata",
-            float(voto) if voto else None, intero(riga["Reviews"]))
-    return attrazioni
-
-
-def leggi_recensioni(cartella):
-    recensioni = []
-    for percorso in sorted(cartella.glob("*/*.csv")):
-        attrazione, lingua = percorso.stem.split("-", 1)
-        with open(percorso, encoding="utf-8", newline="") as f:
-            for riga in csv.DictReader(f, delimiter=";"):
-                anno, mese, viaggio = visita(riga["Type Travel"])
-                recensioni.append(Recensione(
-                    int(attrazione[1:]), pulisci(riga["Name"]), riga["Text"], anno, mese,
-                    int(float(riga["Stars"])), viaggio, lingua))
-    return recensioni
-
-
-def togli_ripetute(recensioni):
-    """La stessa pagina a volte è stata letta due volte: stesso utente, stessa attrazione, stesso testo."""
-    return list({(r.attrazione, r.utente, r.testo): r for r in reversed(recensioni)}.values())[::-1]

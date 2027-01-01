@@ -1,17 +1,16 @@
-"""Crea una piccola raccolta di attrazioni, utenti e recensioni inventati, in esempio/dati.
+"""Crea un database di attrazioni, utenti e recensioni inventati, in esempio/dati/recensioni.db.
 
 Uso:
     python esempio/genera_dati.py
 
-Serve a provare il codice senza distribuire recensioni reali. I file hanno la stessa struttura di
-quelli veri e contengono apposta alcune copie, in numero noto, così i test possono controllarle.
+Serve a provare il codice senza distribuire recensioni reali. Ha la stessa struttura di quello vero e contiene
+apposta, in numero noto, copie, recensioni fuori periodo e un'attrazione senza provincia: così i test li controllano.
 """
-import csv
 import random
-import shutil
+import sqlite3
 from pathlib import Path
 
-CARTELLA = Path(__file__).resolve().parent / "dati"
+DATABASE = Path(__file__).resolve().parent / "dati" / "recensioni.db"
 
 ATTRAZIONI = {
     "Trieste": [("Piazza Esempio", "Points of Interest & Landmarks"), ("Castel Finto", "Castles"),
@@ -26,79 +25,58 @@ ATTRAZIONI = {
                 ("Isola Provvisoria", "Beaches"), ("Borgo di Verifica", "Historic Walking Areas"),
                 ("Mercato Apparente", "Speciality & Gift Shops")],
 }
-VUOTA = ("Tour Senza Recensioni", "City Tours")
-VISITATORI = 900
-RIPETUTE = 12
-MESI = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+VISITATORI = 6000
+COPIE = 12
+FUORI_PERIODO = [(2011, 8), (2023, 7), (None, None)]
+PESO_ANNI = [2, 4, 6, 12, 17, 14, 12, 9, 4, 3, 4, 2]
 PESO_MESI = [5, 4, 5, 8, 8, 9, 12, 20, 10, 7, 5, 6]
-LINGUE = ["Italian", "English", "German", "Russian", "French"]
 
 
-def scrivi(percorso, righe):
-    percorso.parent.mkdir(parents=True, exist_ok=True)
-    with open(percorso, "w", encoding="utf-8", newline="") as f:
-        scrittore = csv.DictWriter(f, righe[0].keys(), delimiter=";", lineterminator="\n")
-        scrittore.writeheader()
-        scrittore.writerows(righe)
-
-
-def genera(cartella):
+def genera(percorso):
     caso = random.Random(42)
-    cartella = Path(cartella)
-    elenco, codici, luoghi = [], {}, {}
+    percorso = Path(percorso)
+    percorso.parent.mkdir(parents=True, exist_ok=True)
+    percorso.unlink(missing_ok=True)
 
-    def aggiungi(nome, categoria, provincia, localita):
-        codice = len(elenco) + 1
-        codici[nome] = (localita, codice)
-        comune = f"Comune_Inventato_Province_of_{provincia}_Friuli_Venezia_Giulia"
-        elenco.append({"Name": nome, "Stars": f"{caso.choice([3.5, 4.0, 4.5, 5.0])}", "Reviews": "1,000",
-                       "Category": categoria, "Date": "2023-07-20",
-                       "Link": f"/Attraction_Review-g{localita}-d{codice}-Reviews-Pagina_Inventata-{comune}.html"})
-
-    for localita, (provincia, voci) in enumerate(ATTRAZIONI.items(), 1):
-        luoghi[provincia] = [nome for nome, _ in voci]
+    luoghi, attrazioni = {}, []
+    for provincia, voci in ATTRAZIONI.items():
         for nome, categoria in voci:
-            aggiungi(nome, categoria, provincia, localita)
-    aggiungi(*VUOTA, "Trieste", 1)
+            attrazioni.append((len(attrazioni) + 1, nome, provincia, categoria))
+            luoghi.setdefault(provincia, []).append(len(attrazioni))
+    senza_provincia = len(attrazioni) + 1
+    attrazioni.append((senza_provincia, "Luogo Senza Provincia", None, "City Tours"))
 
-    recensioni = {}
-
-    def recensione(utente, nome, anno, mese, testo, lingua):
-        viaggio = caso.choice(["Couples", "Family", "Friends", "Solo", None])
-        recensioni.setdefault((nome, lingua), []).append({
-            "Name": utente, "Origin": "Città Inventata", "Contributions": "1",
-            "Stars": f"{caso.choices([1, 2, 3, 4, 5], [2, 3, 10, 30, 55])[0]}.0", "Title": "Titolo inventato",
-            "Text": testo, "Type Travel": f"{MESI[mese - 1]} {anno}" + (f" • {viaggio}" if viaggio else ""),
-            "Written": f"Written {MESI[mese - 1]} 1, {anno}", "Language": lingua, "Address": "None",
-            "Date Scrape": "2023-07-20"})
-
-    province = list(ATTRAZIONI)
-    n = 0
+    recensioni = []
     for v in range(VISITATORI):
-        anno = caso.choices(range(2012, 2023), [2, 4, 6, 12, 17, 14, 12, 9, 4, 3, 4])[0]
-        mese = caso.choices(range(1, 13), PESO_MESI)[0]
-        lingua = caso.choices(LINGUE, [80, 9, 6, 3, 2])[0]
-        provincia = caso.choices(province, [45, 35, 10, 10])[0]
-        scelti = caso.sample(luoghi[provincia], caso.choice([1, 1, 2, 3]))
-        if caso.random() < 0.15:
-            scelti.append(caso.choice(luoghi[caso.choice([p for p in province if p != provincia])]))
-        for nome in scelti:
-            n += 1
-            recensione(f"utente_inventato_{v:04d}", nome, anno, mese,
-                       f"Testo inventato numero {n}: serve solo a provare il programma.", lingua)
-    # La stessa pagina letta due volte: tutte le recensioni compaiono di nuovo.
-    for v in range(RIPETUTE):
-        for _ in range(2):
-            recensione(f"utente_ripetuto_{v:02d}", "Cantina del Test", 2018, 5, f"Recensione ripetuta {v}.", "Italian")
+        anno = caso.choices(range(2012, 2024), PESO_ANNI)[0]
+        mese = caso.randint(1, 6) if anno == 2023 else caso.choices(range(1, 13), PESO_MESI)[0]
+        provincia = caso.choices(list(luoghi), [45, 35, 10, 10])[0]
+        lingua = caso.choices(["Italian", "English", "German"], [80, 12, 8])[0]
+        viaggio = caso.choice(["In coppia", "In famiglia", "Con amici", "Da solo", None])
+        origine = caso.choice(["Trieste, Italy", "Città Inventata", None])
+        for luogo in caso.sample(luoghi[provincia], caso.choice([1, 1, 2, 3])):
+            recensioni.append((luogo, f"utente_inventato_{v:04d}", origine, anno, mese, viaggio, lingua, 0))
+    copia = (1, "utente_inventato_copia", None, 2018, 5, None, "Italian", 1)
+    altre = [(1, "utente_inventato_fuori", None, anno, mese, None, "Italian", 0) for anno, mese in FUORI_PERIODO]
+    recensioni += [copia] * COPIE + altre
+    recensioni.append((senza_provincia, "utente_inventato_altrove", None, 2018, 5, None, "Italian", 0))
 
-    shutil.rmtree(cartella / "ThingsToDo", ignore_errors=True)
-    shutil.rmtree(cartella / "ReviewsThingsToDo", ignore_errors=True)
-    scrivi(cartella / "ThingsToDo" / "Attractions.csv", elenco)
-    for (nome, lingua), righe in recensioni.items():
-        localita, codice = codici[nome]
-        scrivi(cartella / "ReviewsThingsToDo" / f"g{localita}" / f"d{codice}-{lingua}.csv", righe)
+    connessione = sqlite3.connect(percorso)
+    try:
+        connessione.execute("CREATE TABLE attrazioni (id INTEGER PRIMARY KEY, nome TEXT, provincia TEXT, "
+                            "categoria TEXT)")
+        connessione.execute("CREATE TABLE recensioni (id INTEGER PRIMARY KEY, attrazione_id INTEGER, utente TEXT, "
+                            "provenienza TEXT, anno_visita INTEGER, mese_visita INTEGER, tipo_viaggio TEXT, "
+                            "lingua TEXT, copia INTEGER)")
+        connessione.executemany("INSERT INTO attrazioni VALUES (?, ?, ?, ?)", attrazioni)
+        connessione.executemany(
+            "INSERT INTO recensioni (attrazione_id, utente, provenienza, anno_visita, mese_visita, tipo_viaggio, "
+            "lingua, copia) VALUES (?, ?, ?, ?, ?, ?, ?, ?)", recensioni)
+        connessione.commit()
+    finally:
+        connessione.close()
 
 
 if __name__ == "__main__":
-    genera(CARTELLA)
-    print(f"Creata {CARTELLA}")
+    genera(DATABASE)
+    print(f"Creato {DATABASE}")
