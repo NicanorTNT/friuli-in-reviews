@@ -88,7 +88,7 @@ def test_risultati(reali):
 def test_pagina_pubblicata_aggiornata(reali):
     pagina = (articolo.RADICE / "docs" / "index.html").read_text(encoding="utf-8")
     assert pagina == articolo.crea(reali), "rigenera la pagina con: python -m friuli.articolo"
-    assert not re.search(r"<script|<link|src=|@import|url\(", pagina)
+    assert not re.search(r'<script|<link(?! rel="icon" type="image/svg\+xml" href="data:)|src=|@import|url\(', pagina)
 
 
 def test_esempio(database):
